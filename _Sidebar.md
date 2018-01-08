@@ -1,10 +1,10 @@
-Home
+**Home**
 * About
 * [[Meetings]]
 * [[Member Commitments]]
 * Member List
 
-Common Goods
+**Common Goods**
 * Contribution Policy
 * Contributor Compensation
 * Data Dictionary
@@ -13,15 +13,14 @@ Common Goods
 * Geospatial Widget
 * Algorithms
 
-Mobile Tools
+**Mobile Tools**
 * Selection Process
 * Selection Criteria
 * Mobile Tools Summary
 
-Reference Documentation
+**Reference Documentation**
 * Guiding Documents
-* Reference Technologies
-* Reference Technology Table
+* [[Reference Technologies]]
 * Implementation Guides
 * Training Guides
 
