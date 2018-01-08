@@ -1,7 +1,7 @@
 Home
 * About
 * [[Meetings]]
-* Member Commitments
+* [[Member Commitments]]
 * Member List
 
 Common Goods
