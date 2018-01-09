@@ -27,10 +27,19 @@ This page describes the process, timeline, and criteria that will be used to sel
 
 
 ### Selection Criteria
-Proposals for mobile tool partners will be assessed using the following criteria
+Proposals for mobile tool partners will be assessed using the following criteria.
+
 1. Level of current platform coverage of mobile tool requirements
-2. Quality, clarity, and comprehensiveness of technical proposal to address feature gaps and adopt common goods (as applicable) through platform enhancements
-3. Adequacy of plan for long-term support, maintenance, and optimization of deployed tools
-4. Level of alignment of proposed platform enhancements with core mission and other current or planned investments or projects (i.e., how this work is complementary to or complemented by other work in malaria or other areas)
-5. Adequacy of proposed costs for platform enhancements and feasibility with respect to total budget for mobile partner subcontracts
+
+1. Ease of use and intuitiveness of user experience of the current platform
+
+1. Ability to configure (through an administrative user interface) or customize (through minimal revision of code that does not require intervention by core platform developers) the mobile tool to accommodate variability in different deployment settings (note: this variability will be documented in the [[Requirements Documentation]])
+
+1. Quality, clarity, and comprehensiveness of technical proposal to address feature gaps and adopt common goods (as applicable) through platform enhancements
+
+1. Adequacy of plan for long-term support, maintenance, and optimization of deployed tools
+
+1. Level of alignment of proposed platform enhancements with core mission and other current or planned investments or projects (i.e., how this work is complementary to or complemented by other work in malaria or other areas)
+
+1. Adequacy of proposed costs for platform enhancements and feasibility with respect to total budget for mobile partner subcontracts
 
