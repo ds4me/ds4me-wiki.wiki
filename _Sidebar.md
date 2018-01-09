@@ -1,5 +1,5 @@
 **[[Home]]**
-* About
+* Background
 * [[Meetings]]
 * [[Member Commitments]]
 * Member List
