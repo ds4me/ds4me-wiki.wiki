@@ -1,5 +1,14 @@
-This page contains a list of community members software platforms, which use cases defined in the [[Requirements Documentation]] are covered and to what degree, and links to additional detailed information, including:
+This page contains a list of community members software platforms, which use cases defined in the [[Requirements Documentation]] are covered and to what degree, and links to additional detailed information.
 
+***
+
+### Platform Name 
+**Description:**
+
+**Use Case Coverage:** 
+What % of use cases does this platform support?
+
+**Web Links:**
 * Platform website
 * Platform specifications
 * GitHub libraries
@@ -7,6 +16,4 @@ This page contains a list of community members software platforms, which use cas
 * Implementation Guides
 * Training Guides
 
-| Platform Name | Description | Use Case Coverage | Web Links 
-| ---|---|---|---
-| | | What % of use cases does this platform support? | 
+***
