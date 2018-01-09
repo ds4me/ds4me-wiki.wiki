@@ -2,7 +2,7 @@
 * Background
 * [[Meetings]]
 * [[Member Commitments]]
-* Member List
+* [[Member List]]
 
 **Common Goods**
 * Contribution Policy
