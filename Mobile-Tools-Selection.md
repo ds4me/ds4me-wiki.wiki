@@ -19,7 +19,7 @@ This page describes the process, timeline, and criteria that will be used to sel
    * Draft mobile tools software development roadmap
 
 5. May-Dec:
-   * Iterative development, testing, and deployment in 3-4 countries by grant and mobile tool partners
+   * Iterative development and field testing in 3-4 countries by grant and mobile tool partners
 
 6. 2019:
    * Further deployment in 7 more countries by grant partners
