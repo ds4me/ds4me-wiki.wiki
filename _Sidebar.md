@@ -6,7 +6,7 @@
 
 **Common Goods**
 * [[Contribution Policy]]
-* Contributor Compensation
+* [[Contributor Compensation]]
 * Data Dictionary
 * Task Workflows
 * Information Exchange
