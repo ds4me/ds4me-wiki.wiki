@@ -10,10 +10,10 @@ contributors can be involved in decision making.
 
 ## Vocabulary
 
-* A **Contributor** is any individual creating or commenting on an issue or pull request.
-* A **Committer** is a subset of contributors who have been given write access to the repository.
-* A **TC (Technical Committee)** is a group of committers representing the required technical 
-expertise to resolve rare disputes.
+* A **Contributor** is any individual with technical or subject matter expertise who is engaged in creating or commenting on common goods requirements, issues, or pull requests.
+* A **Committer** is a subset of contributors who have been given write access to the repository where the common good is hosted.
+* A **Technical Committee (TC)** is a group of contributors or committers representing the required technical 
+and subject matter expertise to creating and maintaining a common good and have dedicated a substantial amount of time and effort to do so.
 
 # Logging Issues
 
@@ -73,8 +73,3 @@ Resolution may involve returning the issue to committers with suggestions on how
 move forward towards a consensus. It is not expected that a meeting of the TC 
 will resolve all issues on its agenda during that meeting and may prefer to continue
 the discussion happening among the committers.
-
-Members can be added to the TC at any time. Any committer can nominate another committer
-to the TC and the TC uses its standard consensus seeking process to evaluate whether or
-not to add this new member. Members who do not participate consistently at the level of 
-a majority of the other members are expected to resign.
