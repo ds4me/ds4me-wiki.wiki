@@ -1,4 +1,4 @@
-This page describes the current policy for contributors, committers, and technical committees (TCs) involved in creating and maintaining common goods prioritized by this community. This policy, and the overall governance of this community of practice is defined wholly by its members through consensus and is subject to change and evolve as needed. The current policy is based on the [Node.js Community Contributing Guide](https://github.com/nodejs/TSC/blob/master/BasePolicies/CONTRIBUTING.md).
+This page describes the current policy for contributors, committers, and technical committees (TCs) involved in creating and maintaining common goods prioritized by this community. This policy, and the overall governance of this community of practice is defined by its members and is subject to change and evolve as needed. The current policy is based on the [Node.js Community Contributing Guide](https://github.com/nodejs/TSC/blob/master/BasePolicies/CONTRIBUTING.md).
 
 The goal of this document is to create a contribution process that:
 
