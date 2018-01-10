@@ -6,7 +6,7 @@
 
 **Common Goods**
 * [[Contribution Policy]]
-* [[Contributor Compensation]]
+* [[Establishing Technical Committees]]
 * Data Dictionary
 * Task Workflows
 * Information Exchange
