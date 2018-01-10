@@ -18,7 +18,6 @@ This page describes the current process for establishing the technical committee
 
 3. Mar - Oct:
    * Ongoing development and testing of each common good (note that the timeline for each common good may vary depending on its unique scope and will be further defined by its TC)
-   * Define
 
 4. Nov - onward:
    * Ongoing maintenance and support for each common good following deployment of solutions in 3-4 countries through ds4me grant
