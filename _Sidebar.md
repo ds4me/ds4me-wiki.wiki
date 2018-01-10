@@ -1,11 +1,11 @@
 **[[Home]]**
-* Background
+* [[Background]]
 * [[Meetings]]
 * [[Member Commitments]]
 * [[Member List]]
 
 **Common Goods**
-* Contribution Policy
+* [[Contribution Policy]]
 * Contributor Compensation
 * Data Dictionary
 * Task Workflows
