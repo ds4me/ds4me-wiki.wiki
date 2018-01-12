@@ -1,5 +1,9 @@
 Proposals for mobile tool partners will be assessed using the following weighted criteria.
 
+***
+
+### Mobile Tools Selection Criteria
+
 1. Technical Capacity and Appropriateness
     1. Level of current platform coverage of mobile tool requirements (i.e., what % of the requirements does the platform already support)
     1. Ease of use and intuitiveness of user experience of the current platform
