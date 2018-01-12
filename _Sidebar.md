@@ -11,8 +11,8 @@
 * [[Common Goods Summary]]
 * Common Documentation
 * Data Dictionary
-* Data Exchange
 * Task Workflows
+* Data Exchange
 * Geospatial Widget
 * Algorithms
 
