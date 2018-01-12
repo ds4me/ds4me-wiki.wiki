@@ -1,4 +1,6 @@
-Proposals for mobile tool partners will be assessed using the following weighted criteria.
+This page contains a description of the criteria that will be used to assess proposals submitted by community members in response to a request for proposals (RFP) that will be sent out by ds4me grant partners.
+
+**Status:** Anticipated release date for RFPs is March 15, 2018
 
 ***
 
