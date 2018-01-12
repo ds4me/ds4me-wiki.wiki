@@ -3,6 +3,7 @@
 * [[Meetings]]
 * [[Member Commitments]]
 * [[Member List]]
+* [[Collaboration Platforms]]
 
 **Common Goods**
 * [[Contribution Policy]]
