@@ -1,7 +1,12 @@
-Open community calls occur once per month, every second Thursday at 8:00 PST / 11:00 EST / 16:00 UTC / 17:00 CET / 17:00 WAT / 19:00 EAT.
+Open community calls occur once per month, every second Thursday at 8:00 PST / 11:00 EST / 16:00 UTC / 17:00 CET / 17:00 WAT / 19:00 EAT
+
+### Meeting Access Details
+* Link: [https://global.gotomeeting.com/join/702427317](https://global.gotomeeting.com/join/702427317) 
+* Dial in number: +1 (669) 224-3412 
+* Access Code: 702-427-317 
 
 ### 2018 Call Schedule
-* January 11 - [Agenda](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing)
+* January 11 - [Agenda & Minutes](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1eHRBLRcy3Tq-_LFLMtmWczga3PR9jdF8/view?usp=sharing)
 * February 8
 * March 8
 * April 12
