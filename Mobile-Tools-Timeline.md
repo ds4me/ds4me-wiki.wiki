@@ -1,5 +1,7 @@
 This page describes the process and timeline for selecting mobile tool partners for the ds4me grant.
 
+### Process and Timeline
+
 1. Jan 2018:
     * Requirements documentation for mobile tools drafted by grant partners based on desk review of reference documentation and phone interviews with subject matter experts
     * Draft requirements documentation released for open commentary by CoP members 
