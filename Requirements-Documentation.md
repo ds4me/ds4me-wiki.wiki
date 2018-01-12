@@ -1,1 +1,1 @@
-This page will contain the final requirements documentation created through the ds4me grant. See the current working draft [here](https://docs.google.com/document/d/1wQu47SGIqGObaruRaz72CxaLZaPR1Ui-V4-uRS8EOWQ/edit?usp=sharing).
+This page will contain the final requirements documentation created through the ds4me grant. First working draft will be posted here on January 31, 2018.
