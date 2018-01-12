@@ -8,9 +8,11 @@
 **Common Goods**
 * [[Contribution Policy]]
 * [[Common Goods Timeline]]
+* [[Common Goods Summary]]
+* Common Documentation
 * Data Dictionary
+* Data Exchange
 * Task Workflows
-* Information Exchange
 * Geospatial Widget
 * Algorithms
 
