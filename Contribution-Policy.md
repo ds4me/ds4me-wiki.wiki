@@ -1,4 +1,4 @@
-This page describes the current policy for contributors, committers, and technical committees (TCs) involved in creating and maintaining common goods prioritized by this community. This policy, and the overall governance of this community of practice is defined by its members and is subject to change and evolve as needed. The current policy is based on the [Node.js Community Contributing Guide](https://github.com/nodejs/TSC/blob/master/BasePolicies/CONTRIBUTING.md).
+This page describes the current policy for contributors, committers, and technical committees (TCs) involved in creating and maintaining common goods prioritized by this community. This policy, and the overall governance of this community of practice is defined by its members and is subject to change and evolve as needed. The current policy was inspired by the [Node.js Community Contributing Guide](https://github.com/nodejs/TSC/blob/master/BasePolicies/CONTRIBUTING.md).
 
 The goal of this document is to create a contribution process that:
 
@@ -8,12 +8,23 @@ The goal of this document is to create a contribution process that:
 * Creates a transparent decision making process which makes it clear how
 contributors can be involved in decision making.
 
-## Vocabulary
+# Definitions
 
-* A **Contributor** is any individual with technical or subject matter expertise who is engaged in creating or commenting on common goods requirements, issues, or pull requests.
-* A **Committer** is a subset of contributors who have been given write access to the repository where the common good is hosted.
-* A **Technical Committee (TC)** is a group of contributors or committers representing the required technical 
-and subject matter expertise to creating and maintaining a common good and have dedicated a substantial amount of time and effort to do so.
+* A **Common Good** is a work product that can be used by any community members to advance their efforts and the goals of the CoP, including documentation (e.g., implementation guide, endorsed data standards and definitions) or open-source code libraries that can be adopted and integrated into digital platforms.
+
+Community members will play different roles to create each common good, with the roles varying in type of input and time commitment. Every member should participate to the degree that ensures the resulting common good is valuable to their organization’s mission and advances the community's efforts.
+
+* A **Contributor** is any individual who provides input on a common good’s requirements, raises issues, or submits updates to the code (i.e. pull requests). 
+
+   _Time commitment: Ad-hoc participation of 2-3 hours per month._
+
+* A **Committer** is an individual who has been given access to edit a common good (e.g., has write access to the GitHub repository where the code is hosted). 
+
+   _Time commitment:  Dedicated participation of 5-10 hours per month._
+
+* A **Technical Committee (TC)** is a group of committers representing the required technical and subject matter expertise to create, manage the development of, and maintain a common good. 
+
+   _Time commitment:  Substantial participation of 20-40+ per month._
 
 # Logging Issues
 
