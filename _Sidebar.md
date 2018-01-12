@@ -7,7 +7,7 @@
 
 **Common Goods**
 * [[Contribution Policy]]
-* [[Establishing Technical Committees]]
+* [[Common Goods Process and Timeline]]
 * Data Dictionary
 * Task Workflows
 * Information Exchange
