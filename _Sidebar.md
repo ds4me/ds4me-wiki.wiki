@@ -15,8 +15,8 @@
 * Algorithms
 
 **Mobile Tools**
-* [[Mobile Tools Timeline]]
 * [[Selection Criteria]]
+* [[Mobile Tools Timeline]]
 * Mobile Tools Summary
 
 **Reference Documentation**
