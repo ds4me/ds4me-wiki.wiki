@@ -13,7 +13,7 @@
 * Data Dictionary
 * Task Workflows
 * Data Exchange
-* Geospatial Widget
+* [[Geospatial Widget]]
 * Algorithms
 
 **Mobile Tools**
