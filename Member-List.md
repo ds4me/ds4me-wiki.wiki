@@ -1,7 +1,9 @@
 This page contains a list of organizations who have committed as participating members of the community of practice. If you are interested in participating, please reach out to [derek.treatman@vitalwave.com](mailto:derek.treatman@vitalwave.com).
 
 ### Members
+* 2Paths
 * Akros 
+* Aware Technologies
 * CHAI
 * Dimagi
 * FrontlineSMS
