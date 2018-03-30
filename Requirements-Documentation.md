@@ -1,5 +1,7 @@
 This page will contain the final requirements documentation created through the ds4me grant. 
 
-**Status**: First working draft underway.
+**Status**: First draft open for public commentary
 
 ***
+
+* March 29 - [Software Requirements Document DRAFT v0.7](https://drive.google.com/file/d/12GAJD8X6uD8Kk5N6PZMt6BDZF5QIheLL/view?usp=sharing)
