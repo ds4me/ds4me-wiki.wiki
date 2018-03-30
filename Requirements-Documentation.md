@@ -1,6 +1,6 @@
 This page will contain the final requirements documentation created through the ds4me grant. 
 
-**Status**: First draft open for public commentary
+**Status**: First draft open for public commentary (v0.7)
 
 ***
 
