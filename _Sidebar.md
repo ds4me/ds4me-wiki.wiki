@@ -5,16 +5,18 @@
 * [[Member List]]
 * [[Collaboration Platforms]]
 
+**Specifications**
+* [[Roadmap]]
+* [[Requirements Documentation]]
+
 **Common Goods**
 * [[Contribution Policy]]
 * [[Common Goods Timeline]]
 * [[Common Goods Summary]]
 * Common Documentation
-* Data Dictionary
+* Standard Data Dictionary
 * Task Workflows
-* Data Exchange
 * [[Geospatial Widget]]
-* Algorithms
 
 **Mobile Tools**
 * [[Selection Criteria]]
@@ -26,7 +28,3 @@
 * [[Reference Technologies]]
 * Implementation Guides
 * Training Guides
-
-**Specifications**
-* [[Roadmap]]
-* [[Requirements Documentation]]
