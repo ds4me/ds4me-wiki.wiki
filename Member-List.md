@@ -8,7 +8,9 @@ This page contains a list of organizations who have committed as participating m
 * Dimagi
 * FrontlineSMS
 * Health GeoLab Collaborative
+* InSTEDD
 * Liverpool School of Tropical Medicine (LSTM)
+* Mahidol-Oxford Tropical Medicine Research Unit (MORU)
 * Malaria Consortium
 * Medic Mobile
 * Nafundi
