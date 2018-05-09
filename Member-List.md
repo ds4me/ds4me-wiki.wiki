@@ -18,6 +18,7 @@ This page contains a list of organizations who have committed as participating m
 * Ona
 * Open Function & Vera Solutions
 * PATH
+* Peoplesized
 * Population Services International (PSI)
 * TerraFrame
 * Things Prime
@@ -25,4 +26,5 @@ This page contains a list of organizations who have committed as participating m
 * University of Oslo (UiO)
 * University of Washington
 * Vital Wave
+* World Health Organization (WHO)
 
