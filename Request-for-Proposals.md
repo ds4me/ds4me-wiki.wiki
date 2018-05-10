@@ -11,5 +11,5 @@ Applying organizations or consortia must have had experience
 2. Deploying or having these digital tools deployed for malaria surveillance in multiple countries
 
 ### Request for Proposals (RFP) and associated Bidder Coverage Tool (BCT)
-* [Request for Proposals]()
-* [Bidder Coverage Tool]()
+* [Request for Proposals](https://drive.google.com/file/d/1P-QZlsG2ki-1_KE2FUnP1d8g7W5LkaSz/view?usp=sharing)
+* [Bidder Coverage Tool](https://drive.google.com/file/d/1YEFsDMgAt_AhAC7XKTdTVXsGqhyGvBmz/view?usp=sharing)
