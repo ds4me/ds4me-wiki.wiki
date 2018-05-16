@@ -4,6 +4,12 @@ This page contains a link to the Request for Proposals (RFP) proposals for the d
 
 ***
 
+See responses to anonymized **clarifying questions** [here](https://docs.google.com/document/d/1hjv2Op2GP3xilZaRD3OpLERMw89iTkvaV6-DKW6cbA8/edit?usp=sharing) (updated May 16, 2018)
+
+***
+
+**RFP Release:**
+
 To provide countries with a comprehensive malaria information system, a consortium of programmatic and technical partners including the Clinton Health Access Initiative (CHAI), the University of Oslo (UiO), Vital Wave, and the World Health Organization (WHO) has come together to develop and roll out digital solutions. These solutions will include mobile tools and enhancements to DHIS2 (the de facto health management information system and malaria surveillance platform in many countries). Vital Wave is managing the selection of mobile tool partners by means of this Request for Proposals (RFP).
  
 Surveillance systems are the backbone of malaria elimination programs, providing information on where and how transmission occurs and how to target interventions. However, countries face substantial technical challenges in rolling out integrated case-based information systems that collect timely, high-quality data and facilitate appropriate decision-making for elimination. To address these technical challenges, the consortium assessed existing surveillance systems in order to identify gaps that can be addressed with enhancements to DHIS2 and selected mobile tools.
