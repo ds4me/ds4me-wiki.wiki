@@ -20,6 +20,7 @@ This page contains a list of organizations who have committed as participating m
 * PATH
 * Peoplesized
 * Population Services International (PSI)
+* RTI International
 * TerraFrame
 * Things Prime
 * University of California San Francisco (UCSF): DiSARM
