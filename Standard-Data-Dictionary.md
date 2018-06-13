@@ -4,7 +4,7 @@ This page contains requirements documentation and links to relevant workspaces f
 
 ***
 
-###Data Dictionary
+### Data Dictionary
 
 WORKING Data Dictionary: [here](https://docs.google.com/spreadsheets/d/17THu8uJLhY8RW30JcHM2kRWlLK2tjvP6vsG0hO2AtPc/edit?usp=sharing)
 
