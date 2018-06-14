@@ -3,6 +3,15 @@ This page contains requirements documentation and links to relevant workspaces f
 **Status:** Governance structure, objectives, and meeting cadence for this small group now being developed by contributing community of practice members 
 
 ***
+### Implementation Guidance Materials
+
+* M&E Framework: [here](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
+* Implementation and Change Management Framework: outline to be drafted
+* Definition of Scale and Success Criteria: outline to be drafted
+* Pathway and Strategies to Scale: outline to be drafted
+* Pathway and Strategies for Integration with National HIS: outline to be drafted
+
+***
 
 ### Small Group Calls
 * May 24, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1Jbc3HmMQQjYFZHyFWJxLxrb8lVLJ6hq_dCA37f_QqB0/edit?usp=sharing) 
