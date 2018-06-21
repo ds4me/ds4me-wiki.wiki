@@ -1,6 +1,6 @@
 This page contains software requirements documentation created through the ds4me grant. 
 
-**Status**: Updated with priorities for user stories May 7, 2018 (v1.1)
+**Status**: Current version v1.1 published May 7, 2018
 
 ***
 
@@ -10,4 +10,4 @@ This page contains software requirements documentation created through the ds4me
 
 [Appendix B: Implementation Considerations](https://drive.google.com/file/d/1dVOr3ymdfV4Kl14XeT92pW9xElgOZF-Y/view?usp=sharing)
 
-Appendix C: Standard Data Points (under development)
+[Appendix C: Standard Data Points](https://drive.google.com/file/d/10YGxPZQkdf8ZhSwM3gmWFj60Hq6re51E/view?usp=sharing)
