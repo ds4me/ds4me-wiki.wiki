@@ -13,11 +13,11 @@ This page contains requirements documentation and links to relevant workspaces f
 ### Implementation Guidance Materials
 
 #### Materials Created by DS4ME Grant Partners and CoP Members
-* M&E Framework: [here](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
-* Implementation and Change Management Framework: outline to be drafted
-* Definition of Scale and Success Criteria: outline to be drafted
-* Pathway and Strategies to Scale: outline to be drafted
-* Pathway and Strategies for Integration with National HIS: outline to be drafted
+* [DS4ME M&E Framework](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
+* Implementation and Change Management Framework (pending)
+* Definition of Scale and Success Criteria (pending)
+* Pathway and Strategies to Scale (pending)
+* Pathway and Strategies for Institutionalization inside National HIS Ecosystem (pending)
 
 #### Existing Public Materials
 * [MAPS Toolkit](http://www.who.int/life-course/publications/mhealth-toolkit/en/)
