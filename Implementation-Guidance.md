@@ -22,7 +22,7 @@ This page contains requirements documentation and links to relevant workspaces f
 #### Existing Public Materials
 * [MAPS Toolkit](http://www.who.int/life-course/publications/mhealth-toolkit/en/): A self-assessment framework for facilitating the growth of mHealth projects from pilot to scale.
 * [Journey to Scale](https://www.path.org/publications/files/TS_dhs_journey_to_scale.pdf)
-* [Beyond Scale](http://digitalimpactalliance.org/beyondscale/#)
+* [Beyond Scale](http://digitalimpactalliance.org/beyondscale/#): A collection of practical tools and guidance to support the evolution of digitally-enabled programs to achieve long-term sustainability.
 * [Health Information System Geo-enabling Toolkit](https://healthgeolab.net/resources/reference-materials/): This resource library provided by the Health GeoLab Collaborative aims at improving the management and use of geospatial data and technologies in health systems.
 * [Obstacles to Integration](https://drive.google.com/file/d/0B_RUEKy5Lc7BczJxUnBsQ3M2cXc/view?usp=sharing)
 * [Community Health Worker Impact Report](https://chwimpact.org/): Highlights the challenges and best practices for amplifying the impact of health programs at the community level.
