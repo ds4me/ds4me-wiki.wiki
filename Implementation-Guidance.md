@@ -24,4 +24,4 @@ This page contains requirements documentation and links to relevant workspaces f
 * [Journey to Scale](https://www.path.org/publications/files/TS_dhs_journey_to_scale.pdf)
 * [Beyond Scale](http://digitalimpactalliance.org/beyondscale/#)
 * [Health Information System Geo-enabling Toolkit](https://healthgeolab.net/resources/reference-materials/)
-* Obstacles to Integration
+* [Obstacles to Integration](https://drive.google.com/file/d/0B_RUEKy5Lc7BczJxUnBsQ3M2cXc/view?usp=sharing)
