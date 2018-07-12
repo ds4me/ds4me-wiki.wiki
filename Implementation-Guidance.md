@@ -12,7 +12,7 @@ This page contains requirements documentation and links to relevant workspaces f
 ***
 ### Implementation Guidance Materials
 
-#### Materials Created by DS4ME Grant Partners and CoP Members
+#### Materials Created by DSME Grant Partners and CoP Members
 * [DS4ME M&E Framework](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
 * Implementation and Change Management Framework (pending)
 * Definition of Scale and Success Criteria (pending)
