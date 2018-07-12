@@ -14,7 +14,7 @@
 * [[Common Goods Timeline]]
 * [[Common Goods Summary]]
 * [[Implementation Guidance]]
-* [[Standard Data Dictionary]]
+* [[Common Data Dictionary]]
 * Task Workflows
 * [[Geospatial Widget]]
 
