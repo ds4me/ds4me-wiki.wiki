@@ -11,8 +11,8 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * March 8 - [Agenda & Minutes](https://docs.google.com/document/d/1lcbDKdrfOfb09x9gtNX54RdP3286Z25mcK65QjweJLg/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1svWdhQ--Eq6ZzKGEQb-1xl-EIsdpMic3/view?usp=sharing)
 * April 12 - [Agenda & Minutes](https://docs.google.com/document/d/1PcDVjue-NFDqzjeRWeQCJpU22D6-TTnUMbfLgHz6DlY/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1IkaeH6nevdllUFcRDXxB4LePKgaprfRJ/view?usp=sharing)
 * May 10 - [Agenda & Minutes](https://docs.google.com/document/d/1c973DUqORwS9vh9pZU-i0bBvLZGm-Vkfa1HKRZ8d1ug/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1QH81MVsAPQG2PzWw9fGr4q4-OyuvJtJd/view?usp=sharing)
-* June 14 - [Agenda](https://docs.google.com/document/d/138ziR3Lfk4zaeIXajBy1cHMY6dXEku9VS5RDURoHonA/edit?usp=sharing)
-* July 12
+* June 14 - [Agenda & Minutes](https://docs.google.com/document/d/138ziR3Lfk4zaeIXajBy1cHMY6dXEku9VS5RDURoHonA/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1RPuMbqdLGSsB5iN1PRD5obwDxDZ3RFeS/view?usp=sharing)
+* July 12 - [Agenda & Minutes](https://docs.google.com/document/d/1t9cOQ1SDPNDRQj0Tff4cK51fK-V8iiZpoT29ZMwNrJc/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1gMsUllxaQNaRZwHFWqWUlgQl3f4YYmwM/view?usp=sharing)
 * August 9
 * September 13
 * October 11
