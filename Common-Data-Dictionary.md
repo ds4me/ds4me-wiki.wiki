@@ -1,4 +1,4 @@
-This page contains requirements documentation and links to relevant workspaces for collaboration on the Standard Data Dictionary common good.
+This page contains requirements documentation and links to relevant workspaces for collaboration on the Common Data Dictionary common good.
 
 **Status:** Governance structure, objectives, and meeting cadence for this small group now being developed by contributing community of practice members 
 
@@ -6,7 +6,7 @@ This page contains requirements documentation and links to relevant workspaces f
 
 ### Data Dictionary
 
-WORKING Data Dictionary: [here](https://docs.google.com/spreadsheets/d/17THu8uJLhY8RW30JcHM2kRWlLK2tjvP6vsG0hO2AtPc/edit?usp=sharing)
+WORKING Common Data Dictionary: [here](https://docs.google.com/spreadsheets/d/17THu8uJLhY8RW30JcHM2kRWlLK2tjvP6vsG0hO2AtPc/edit?usp=sharing)
 
 ***
 
