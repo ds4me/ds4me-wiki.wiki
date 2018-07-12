@@ -3,9 +3,11 @@ This page contains requirements documentation and links to relevant workspaces f
 **Status:** Governance structure, objectives, and meeting cadence for this small group now being developed by contributing community of practice members 
 
 ***
-### Implementation Guidance Materials
 
 WORKING Implementation Guidance Frameworks: [here](https://docs.google.com/spreadsheets/d/1KRfrcVYwrXHS030DBZcbo_P51iAM7rJ3wg8Xk8_17Fg/edit?usp=sharing)
+
+***
+### Implementation Guidance Materials
 
 #### Materials Created by DSME Grant Partners and CoP Members
 * [DSME M&E Framework](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
