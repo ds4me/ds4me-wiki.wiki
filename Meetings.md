@@ -18,3 +18,10 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * October 11
 * November 8
 * December 13
+
+***
+
+### 2018 In-Person CoP Meeting
+* **Location**: New York City 
+* **Dates**: July 23-25, 2018 
+* **Agenda**: [DRAFT Agenda](https://docs.google.com/document/d/11DQMd-duO_gFQKNZp__LV5g2AoyYsE2h4DkXNeq5vTA/edit?usp=sharing) (open for comment)
