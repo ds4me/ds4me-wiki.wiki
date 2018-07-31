@@ -17,3 +17,11 @@ Draft requirements: [here](https://docs.google.com/document/d/1kcn_4etRfAKK86PiB
   * Link: [https://global.gotomeeting.com/join/702427317](https://global.gotomeeting.com/join/702427317) 
   * Dial in number: +1 (669) 224-3412 
   * Access Code: 702-427-317 
+
+***
+
+### Relevant Public Materials
+
+#### Publications
+
+* Engaging global youth in participatory spatial data creation for the UN sustainable development goals: The case of open mapping for malaria prevention, Applied Geography, Volume 98, 2018, Pages 143-155, [https://doi.org/10.1016/j.apgeog.2018.07.013](https://doi.org/10.1016/j.apgeog.2018.07.013)
