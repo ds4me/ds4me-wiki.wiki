@@ -5,8 +5,7 @@ The page includes descriptions of all platforms used for collaboration, their sp
 * Repositories for common goods (to be created)
 
 ### Slack
-* General channel for announcements and general questions: [here](https://join.slack.com/t/ds4me/shared_invite/enQtMjkyNDg2MDI3NzYxLTI0MTdlNDlkNTQ5ZjgxZGYwYjc4YjQyODVmYjIzYzZlNGQ1Y2UyYzJmNmNjNjkxMTU4ZTkwNzJjMjAxMWIyNTk)
-* Specific channels to be created for common goods (to be created)
+* Channels for general announcements and questions, and for small working groups: [here](https://join.slack.com/t/ds4me/shared_invite/enQtMzg3MjQwNTYxODc1LTQ4ZGZiNWU5M2I4M2NiOGZkNjY4ZTU2OWJjYWFiZWNlZDBlZDlkYjYwNTc3YzVjM2U1YzNlMGM3MmM1YjZiYzU)
 
 ### Google Docs
 * Platform for facilitating meetings, and collaborating on working drafts for requirements documentation
