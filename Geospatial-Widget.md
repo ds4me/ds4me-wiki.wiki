@@ -40,7 +40,7 @@ This page contains requirements documentation and links to relevant workspaces f
 
 * Engaging global youth in participatory spatial data creation for the UN sustainable development goals: The case of open mapping for malaria prevention, Applied Geography, Volume 98, 2018, Pages 143-155, [https://doi.org/10.1016/j.apgeog.2018.07.013](https://doi.org/10.1016/j.apgeog.2018.07.013)
 
-#### Software Libraries
+#### Software Libraries and Specifications
 
 * **Kujaku**: Mapping and check-in library for Android using MapBox SDK: [https://github.com/onaio/kujaku](https://github.com/onaio/kujaku)
 * **MapBox SDK**: [https://www.mapbox.com/android-docs/maps/overview/](https://www.mapbox.com/android-docs/maps/overview/)
