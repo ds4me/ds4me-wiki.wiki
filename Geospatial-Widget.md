@@ -1,13 +1,14 @@
-This page contains requirements documentation and links to relevant workspaces for collaboration on the Geospatial Widget common good.
+This page contains requirements documentation and links to relevant workspaces for collaboration on the Geospatial Widget (GW) and Common Geo-Repository (CGR) common goods.
 
-**Status:** Draft requirements open for commentary and revision to interested community of practice members 
+**Status:** Development of functional specifications for interfaces between GW, CGR, and mobile host application underway
 
 ***
 
 ### Documentation and Workspaces
 
 * Functional Requirements Document: [here](https://docs.google.com/document/d/1aJFSVTeAYszU3c2170jvHJlsku6_4HMn6IAlZ2YDtCQ/edit?usp=sharing) (DRAFT v0.1)
-* Common Geo-Registry Specification Repository: [here](https://github.com/terraframe/common-geo-registry-specification)
+* GitHub Repository: CGR Specification: [https://github.com/terraframe/common-geo-registry-specification](https://github.com/terraframe/common-geo-registry-specification)
+* GitHub Repository: GeoPrism Implementation of CGR Specification: [https://github.com/terraframe/geoprism-geo-registry](https://github.com/terraframe/geoprism-geo-registry)
 
 ***
 
@@ -38,3 +39,9 @@ This page contains requirements documentation and links to relevant workspaces f
 #### Publications
 
 * Engaging global youth in participatory spatial data creation for the UN sustainable development goals: The case of open mapping for malaria prevention, Applied Geography, Volume 98, 2018, Pages 143-155, [https://doi.org/10.1016/j.apgeog.2018.07.013](https://doi.org/10.1016/j.apgeog.2018.07.013)
+
+#### Software Libraries
+
+* **Kujaku**: Mapping and check-in library for Android using MapBox SDK: [https://github.com/onaio/kujaku](https://github.com/onaio/kujaku)
+* **MapBox SDK**: [https://www.mapbox.com/android-docs/maps/overview/](https://www.mapbox.com/android-docs/maps/overview/)
+* **GeoPrism**: Integrated platform for data management and GIS [https://github.com/terraframe/geoprism](https://github.com/terraframe/geoprism)
