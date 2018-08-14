@@ -44,4 +44,5 @@ This page contains requirements documentation and links to relevant workspaces f
 
 * **Kujaku**: Mapping and check-in library for Android using MapBox SDK: [https://github.com/onaio/kujaku](https://github.com/onaio/kujaku)
 * **MapBox SDK**: [https://www.mapbox.com/android-docs/maps/overview/](https://www.mapbox.com/android-docs/maps/overview/)
+* **MapBox Vector Tile Specifications**: [https://github.com/mapbox/vector-tile-spec](https://github.com/mapbox/vector-tile-spec), [https://github.com/mapbox/vector-tile-spec/tree/v3.0-3d/3.0](https://github.com/mapbox/vector-tile-spec/tree/v3.0-3d/3.0)
 * **GeoPrism**: Integrated platform for data management and GIS [https://github.com/terraframe/geoprism](https://github.com/terraframe/geoprism)
