@@ -26,3 +26,12 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * **Dates**: July 23-25, 2018 
 * **Agenda**: [here](https://docs.google.com/document/d/1BVGqcdOT58TOWK5AFqklPy8oM3mzTc4q5OZEQ0av-YQ/edit?usp=sharing)
 * **Report**: [here](https://drive.google.com/file/d/1DKNMd4X_fKNLwBk9NQYiPcHsTyh7bW7a/view?usp=sharing)
+* **Slides**: [here](https://drive.google.com/file/d/17X_mA7SeBe0061xE69qXZMIP29gt5oRw/view?usp=sharing)
+* **Technology Showcase**:
+  * [Apache Nifi](https://nifi.apache.org/)
+  * [Coconut Surveillance](https://coconutsurveillance.org/)
+  * [DHIS2 Android](https://www.dhis2.org/roadmap-android)
+  * [DiSARM](http://www.disarm.io/)
+  * [mSpray](https://akros.com/mspray/)
+  * [Medic Mobile RDT Image Capture](https://play.google.com/store/apps/details?id=edu.washington.cs.ubicomplab.rdt_reader&hl=en_US)
+  * [Visualize No Malaria](http://visualizenomalaria.org/)
