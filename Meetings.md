@@ -32,6 +32,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
   * [Coconut Surveillance](https://coconutsurveillance.org/)
   * [DHIS2 Android](https://www.dhis2.org/roadmap-android)
   * [DiSARM](http://www.disarm.io/)
+  * [GeoPrism](https://terraframe.com/geoprism/)
   * [mSpray](https://akros.com/mspray/)
   * [Medic Mobile RDT Image Capture](https://play.google.com/store/apps/details?id=edu.washington.cs.ubicomplab.rdt_reader&hl=en_US)
   * [Visualize No Malaria](http://visualizenomalaria.org/)
