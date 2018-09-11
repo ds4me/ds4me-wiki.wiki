@@ -18,7 +18,7 @@ This page contains requirements documentation and links to relevant workspaces f
 * March 2 - [Agenda & Minutes](https://docs.google.com/document/d/1REufVjHqKnFCo7ne-7NJF7Gbmdh0TLFpsKQxqUXYMjE/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1j3fMLZfsSaYbb2xWNVSJWoEgrt4zmuNM/view?usp=sharing)
 * August 13 - [Agenda & Minutes](https://docs.google.com/document/d/1ubmLQqMFCh8_aQJ4v0BT-7iIOfrRDvVWB6UBV224x3k/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1wsKUCUmfQXYraZAoYftC_m_B6ZeGEKm6/view?usp=sharing)
 * August 27 - [Agenda & Minutes](https://docs.google.com/document/d/1-ZNMYRBTQPhJkr1ue-hQ4ia3pw_hB8wDgCYeHCYt8OE/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=19661CmtAHQVxIxeG-nh2k84m6I3D-3iQ)
-* September 10
+* September 10 - [Agenda & Minutes](https://docs.google.com/document/d/1DvjN4Mv_DErYBNZb-0E7_g9G48_o2h09B-tYrD9hhLM/edit?usp=sharing)
 * September 24
 * October 8
 * October 22
