@@ -7,7 +7,7 @@ This page contains requirements documentation and links to relevant workspaces f
 ### Documentation and Workspaces
 
 * Functional Requirements Document: [DRAFT v0.1](https://docs.google.com/document/d/1aJFSVTeAYszU3c2170jvHJlsku6_4HMn6IAlZ2YDtCQ/edit?usp=sharing)
-* GitHub Repository: [CGR Specification](https://github.com/terraframe/common-geo-registry-specification)
+* GitHub Repository: [Interface Specifications](https://github.com/terraframe/common-geo-registry-specification)
 * GitHub Repository: [GeoPrism Implementation of CGR Specification](https://github.com/terraframe/geoprism-geo-registry)
 
 ***
