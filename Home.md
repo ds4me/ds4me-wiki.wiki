@@ -4,7 +4,7 @@ The establishment of this community of practice was made possible by the Digital
 
 ### Purpose
 * Optimize donor investments in malaria and other health areas
-* Reduce redundant work and technology fragmentation by creating transparency into the requirements development and tool selection process for the ds4me grant
+* Reduce redundant work and technology fragmentation by creating transparency into the requirements development and tool selection process for the DSME grant
 * Provide an open forum for implementers and subject matter experts to collaborate on technology solutions that support standard processes for malaria elimination that have been endorsed by the World Health Organization (WHO)
 * Provide a platform for disseminating guiding documents and facilitating engagement and implementation by national malaria control programs
 
