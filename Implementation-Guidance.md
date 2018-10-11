@@ -1,10 +1,11 @@
 This page contains requirements documentation and links to relevant workspaces for collaboration on the Implementation Guidance common good.
 
-**Status:** Governance structure, objectives, and meeting cadence for this small group now being developed by contributing community of practice members 
+**Status:** Governance structure, objectives, and meeting cadence for this working group now being developed by contributing community of practice members. 
 
 ***
 
 WORKING Implementation Guidance Frameworks: [here](https://docs.google.com/spreadsheets/d/1KRfrcVYwrXHS030DBZcbo_P51iAM7rJ3wg8Xk8_17Fg/edit?usp=sharing)
+WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing)
 
 ***
 ### Implementation Guidance Materials
@@ -22,7 +23,8 @@ WORKING Implementation Guidance Frameworks: [here](https://docs.google.com/sprea
 
 ***
 
-### Small Group Calls
+### Working Group Calls
 * May 24, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1jJ-0CmKrWsQVNU8uueLC9_4C-vcL2q5GgOydaQFUxNk/edit?usp=sharing) 
 * June 26, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1n4RqY33evSsL4UHY2ZQLm0Jzt_ekNfqpP6nN1VBfHtg/edit?usp=sharing)
-* Next Call TBD
+* October 10, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1asMOrfmwk12HdM2x2Eb07Mcnnes6yz54pLOvX2G-oxs/edit?usp=sharing)
+* November 7, 2018
