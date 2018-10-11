@@ -1,10 +1,9 @@
 This page contains requirements documentation and links to relevant workspaces for collaboration on the Implementation Guidance common good.
 
-**Status:** Governance structure, objectives, and meeting cadence for this working group now being developed by contributing community of practice members. 
+**Status:** Input requested from community members on [Implementation Guidance Toolkit Ideas](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing). 
 
 ***
 
-WORKING Implementation Guidance Frameworks: [here](https://docs.google.com/spreadsheets/d/1KRfrcVYwrXHS030DBZcbo_P51iAM7rJ3wg8Xk8_17Fg/edit?usp=sharing)
 WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing)
 
 ***
@@ -12,6 +11,7 @@ WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/sp
 
 #### Materials Created by DSME Grant Partners and CoP Members
 * [DSME M&E Framework](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
+* [DRAFT Implementation Guidance Frameworks](https://docs.google.com/spreadsheets/d/1KRfrcVYwrXHS030DBZcbo_P51iAM7rJ3wg8Xk8_17Fg/edit?usp=sharing) (updated July 24, 2018)
 
 #### Existing Public Materials
 * [MAPS Toolkit](http://www.who.int/life-course/publications/mhealth-toolkit/en/): A self-assessment framework for facilitating the growth of mHealth projects from pilot to scale.
