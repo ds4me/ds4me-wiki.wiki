@@ -16,7 +16,7 @@
 * [[Implementation Guidance]]
 * [[Common Data Dictionary]]
 * Task Workflows
-* [[Geospatial Widget & Common Geo-registry]]
+* [[Geospatial Widget &amp; Common Geo registry]]
 
 **Mobile Tools**
 * [[Request for Proposals]]
