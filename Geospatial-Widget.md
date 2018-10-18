@@ -1,4 +1,4 @@
-This page contains requirements documentation and links to relevant workspaces for collaboration on the Geospatial Widget (GW) and Common Geo-Repository (CGR) common goods.
+This page contains requirements documentation and links to relevant workspaces for collaboration on the Geospatial Widget (GW) and Common Geo-registry (CGR) common goods.
 
 **Status:** Development of functional specifications for interfaces between GW, CGR, and mobile host application underway
 
