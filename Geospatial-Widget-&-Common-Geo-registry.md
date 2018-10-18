@@ -40,9 +40,12 @@ This page contains requirements documentation and links to relevant workspaces f
 
 * Engaging global youth in participatory spatial data creation for the UN sustainable development goals: The case of open mapping for malaria prevention, Applied Geography, Volume 98, 2018, Pages 143-155, [https://doi.org/10.1016/j.apgeog.2018.07.013](https://doi.org/10.1016/j.apgeog.2018.07.013)
 
-#### Software Libraries and Specifications
+#### Reference Materials
 
 * **Geospatial Data and Technologies**: Reference material produced by the Health GeoLab Collaborative including guidance and toolkits to enable health information systems to benefit from the power of geography, geospatial data and technologies: [https://healthgeolab.net/resources/reference-materials/](https://healthgeolab.net/resources/reference-materials/)
+
+#### Software Libraries and Specifications
+
 * **Kujaku**: Mapping and check-in library for Android using MapBox SDK: [https://github.com/onaio/kujaku](https://github.com/onaio/kujaku)
 * **MapBox SDK**: [https://www.mapbox.com/android-docs/maps/overview/](https://www.mapbox.com/android-docs/maps/overview/)
 * **MapBox Vector Tile Specifications**: [https://github.com/mapbox/vector-tile-spec](https://github.com/mapbox/vector-tile-spec), [https://github.com/mapbox/vector-tile-spec/tree/v3.0-3d/3.0](https://github.com/mapbox/vector-tile-spec/tree/v3.0-3d/3.0)
