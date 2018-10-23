@@ -21,7 +21,7 @@ This page contains requirements documentation and links to relevant workspaces f
 * September 10 - [Agenda & Minutes](https://docs.google.com/document/d/1DvjN4Mv_DErYBNZb-0E7_g9G48_o2h09B-tYrD9hhLM/edit?usp=sharing)
 * September 24 - [Agenda & Minutes](https://docs.google.com/document/d/1CY7D224z8H8PDYDJ13jNNMQCO3ZMHajZv172avJZ-xw/edit?usp=sharing)
 * October 8 -  [Agenda & Minutes](https://docs.google.com/document/d/1Qkm_vd3Ev5ZvqsaR91SEiOCt4jAnd3TP38kA_nyOvGc/edit?usp=sharing)
-* October 22
+* October 22 -  [Agenda & Minutes](https://docs.google.com/document/d/1KEmMERcv45nhewzk0JMFqu-0uFWTUWIlXSTU5tFBlk4/edit?usp=sharing)
 * November 5
 * November 19
 * December 3
