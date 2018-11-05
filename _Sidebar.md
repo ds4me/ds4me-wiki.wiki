@@ -1,5 +1,6 @@
 **[[Home]]**
 * [[Background]]
+* [[Newsletter]]
 * [[Meetings]]
 * [[Member Commitments]]
 * [[Member List]]
