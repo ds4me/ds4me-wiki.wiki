@@ -1,4 +1,4 @@
-Open community calls occur once per month, every second Thursday at 8:00 PST / 11:00 EST / *16:00 UTC* / 17:00 CET / 17:00 WAT / 18:00 SAST / 19:00 EAT
+Open community calls occur once per month, every second Thursday at 8:00 PST / 11:00 EST / **16:00 UTC** / 17:00 CET / 17:00 WAT / 18:00 SAST / 19:00 EAT
 
 ### Meeting Access Details
 * Link: [https://global.gotomeeting.com/join/702427317](https://global.gotomeeting.com/join/702427317) 
