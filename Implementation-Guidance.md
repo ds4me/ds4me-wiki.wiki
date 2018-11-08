@@ -20,6 +20,7 @@ WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/sp
 * [Health Information System Geo-enabling Toolkit](https://healthgeolab.net/resources/reference-materials/): This resource library provided by the Health GeoLab Collaborative aims at improving the management and use of geospatial data and technologies in health systems.
 * [Obstacles to Integration](https://drive.google.com/file/d/0B_RUEKy5Lc7BczJxUnBsQ3M2cXc/view?usp=sharing): A simple guide describing the steps to integrating two systems.
 * [Community Health Worker Impact Report](https://chwimpact.org/): Highlights the challenges and best practices for amplifying the impact of health programs at the community level.
+* [Costing malaria surveillance systems and mobile reporting for private sector providers in Cambodia, Lao PDR and Myanmar: Is it affordable?](https://drive.google.com/file/d/15vU7oY_AcFDFv1KAbLsGGY22KIh2imXE/view?usp=sharing): Study conducted by PSI comparing annual financial costs of introducing and maintaining an electronic surveillance system in malaria elimination settings in Cambodia, Lao PDR, and Myanmar (published Nov 1, 2018).
 
 ***
 
