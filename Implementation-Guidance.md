@@ -1,4 +1,4 @@
-This page contains requirements documentation and links to relevant workspaces for collaboration on the Implementation Guidance common good.
+This page contains documentation relevant to implementers and links to workspaces for collaboration on additional Implementation Guidance materials.
 
 **Status:** Input requested from community members on [Implementation Guidance Toolkit Ideas](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing). 
 
