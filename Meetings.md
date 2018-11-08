@@ -21,7 +21,15 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 
 ***
 
-### 2018 In-Person CoP Meeting
+### 2018 DSME Update at ASTMH
+* **Location**: New Orleans
+* **Dates**: October 28 - November 1, 2018 
+* **Poster**: [here](https://drive.google.com/file/d/1CMk1hKpFWTFx8ovSx-Uc2Z4YS8hlsa8h/view?usp=sharing)
+* **Presentation**: [here](https://drive.google.com/file/d/1Sv5OjHkWItD89sAqELsQxt-BnwnjfIzg/view?usp=sharing)
+
+***
+
+### 2018 DSME COP In-Person Meeting
 * **Location**: New York City 
 * **Dates**: July 23-25, 2018 
 * **Agenda**: [here](https://docs.google.com/document/d/1BVGqcdOT58TOWK5AFqklPy8oM3mzTc4q5OZEQ0av-YQ/edit?usp=sharing)
