@@ -1,6 +1,6 @@
-This page contains a link to the Request for Proposals (RFP) proposals for the ds4me mobile tool selection process and eligibility criteria for organizations who wish to submit a proposal.
+This page contains a link to the Request for Proposals (RFP) proposals for the DSME mobile tool selection process and eligibility criteria for organizations who wish to submit a proposal.
 
-**Status:** RFP released on May 7, 2018
+**Status:** Closed
 
 ***
 
