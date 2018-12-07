@@ -8,6 +8,7 @@ This page contains a list of organizations who have committed as participating m
 1. Dimagi
 1. FrontlineSMS
 1. Health GeoLab Collaborative
+1. Humanitarian OpenStreetMap Team
 1. InSTEDD
 1. Liverpool School of Tropical Medicine (LSTM)
 1. Mahidol-Oxford Tropical Medicine Research Unit (MORU)
