@@ -12,4 +12,4 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 ### Published Editions
 
 * [Q3 2018 - First Edition](https://drive.google.com/file/d/1TFWWJX_XTxIqx2SpSAlGTQQ089pMrZ5F/view?usp=sharing)
-* [Q3 2018 - Transitioning to a New Digital Solution](https://drive.google.com/file/d/1wI6VTzek6G_NAJnckBzIdFoVBno1tPUJ/view?usp=sharing)
+* [Q4 2018 - Transitioning to a New Digital Solution](https://drive.google.com/file/d/1wI6VTzek6G_NAJnckBzIdFoVBno1tPUJ/view?usp=sharing)
