@@ -17,7 +17,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * September 13 - [Agenda & Minutes](https://docs.google.com/document/d/1XfA_PMEY5yw8DBLWAWtb6YImN98B0AmEyOqpuf5uBJw/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1iEMED0PCrg8r_HDSx0b9a8M02gQCDncQ/view?usp=sharing)
 * October 11 - [Agenda & Minutes](https://docs.google.com/document/d/1S6JheLK3dT3X7CjY8DIfLE5JhgVDbSTJwBXzUaeSo4U/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1FsnNVe6qpOgJrg4gOUaz7bec4PXQPnFa/view?usp=sharing)
 * November 8 - [Agenda & Minutes](https://docs.google.com/document/d/1TdPzcK1c8Swfd499VmaQOVHnJiVoHGqdePN66CVmhVs/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1hsZ1uGIhfOyJbbuB-4suq0tEPBWo25P3/view?usp=sharing)
-* December 13
+* December 13 - [Agenda](https://docs.google.com/document/d/14FtLbDsH8hWzqhLY13WKH69KOBuXi8d-Ck6naKwRzLA/edit?usp=sharing)
 
 ***
 
