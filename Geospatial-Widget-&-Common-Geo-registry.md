@@ -7,9 +7,9 @@ This page contains requirements documentation and links to relevant workspaces f
 ### Documentation and Workspaces
 
 * [Geospatial Widget and Common Geo-registry Architecture v0.4](https://docs.google.com/document/d/1aJFSVTeAYszU3c2170jvHJlsku6_4HMn6IAlZ2YDtCQ/edit?usp=sharing)
-* [GW GitHub Repository](https://github.com/onaio/kujaku/issues)
-* [CGR Interface Specifications GitHub Repository](https://github.com/terraframe/common-geo-registry-specification)
-* [GeoPrism Implementation of CGR Specification](https://github.com/terraframe/geoprism-geo-registry)
+* [GitHub Repository for GW Library](https://github.com/onaio/kujaku/issues)
+* [GitHub Repository for CGR Interface Specifications](https://github.com/terraframe/common-geo-registry-specification)
+* [GitHub Repository for GeoPrism Implementation of CGR Specification](https://github.com/terraframe/geoprism-geo-registry)
 
 ***
 
