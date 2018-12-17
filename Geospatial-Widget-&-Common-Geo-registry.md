@@ -12,6 +12,35 @@ This page contains requirements documentation and links to relevant workspaces f
 
 ***
 
+### 2019 Call Schedule
+
+* January 14
+* January 28
+* February 4
+* February 18
+* March 4
+* March 18
+* April 1
+* April 15
+* April 29
+* May 13
+* May 27
+* June 10
+* June 24
+* July 8
+* July 22
+* August 5
+* August 19
+* September 2
+* September 16
+* September 30
+* October 14
+* October 28
+* November 11
+* November 25
+* December 9
+* December 23
+
 ### 2018 Call Schedule
 
 * February 16 - [Agenda & Minutes](https://docs.google.com/document/d/1dRnTyUAsnev1bj6ckjCvjx3ukbNnx0hkLfP5cOwTyuU/edit?usp=sharing)
@@ -25,7 +54,7 @@ This page contains requirements documentation and links to relevant workspaces f
 * November 5 - [Agenda & Minutes](https://docs.google.com/document/d/1yL_nGLfjePVzdepzozDc-wDUOappZdZ6wS9Oidy7czI/edit?usp=sharing)
 * November 19 - [Agenda & Minutes](https://docs.google.com/document/d/1ke5noQWHlK-4uuurDMSYfEFmEvc4o1E0f2HV8JnkS4Y/edit?usp=sharing)
 * December 3 - [Agenda & Minutes](https://docs.google.com/document/d/1Qy_vm43HPXLfPRxTnzY765WPU29uxTRT4pVg_ZRLaIg/edit?usp=sharing)
-* December 17
+* December 17 - [Agenda & Minutes](https://docs.google.com/document/d/1uXCfZdaEyxhrYuw0RQVL2eERXUBx0Kv2d2HGnTcVEJs/edit#heading=h.9tctyxhi45i9)
 
 #### Call-in Details
   * Link: [https://global.gotomeeting.com/join/702427317](https://global.gotomeeting.com/join/702427317) 
