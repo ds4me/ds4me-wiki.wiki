@@ -5,6 +5,20 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * Dial in number: +1 (669) 224-3412 
 * Access Code: 702-427-317 
 
+### 2019 Call Schedule
+* January 10
+* February 14
+* March 14
+* April 11
+* May 9
+* June 13
+* July 11
+* August 8
+* September 12
+* October 10
+* November 14
+* December 12
+
 ### 2018 Call Schedule
 * January 11 - [Agenda & Minutes](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1eHRBLRcy3Tq-_LFLMtmWczga3PR9jdF8/view?usp=sharing)
 * February 8 - [Agenda & Minutes](https://docs.google.com/document/d/1nhNiqDYPPBe61sW5pCZs4VsI7TIf9MfMIqxPxJHaTZU/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1PM-n0Hl2TCKSo0qQN9Re3fBwT-Fe6dci/view?usp=sharing)
@@ -17,7 +31,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * September 13 - [Agenda & Minutes](https://docs.google.com/document/d/1XfA_PMEY5yw8DBLWAWtb6YImN98B0AmEyOqpuf5uBJw/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1iEMED0PCrg8r_HDSx0b9a8M02gQCDncQ/view?usp=sharing)
 * October 11 - [Agenda & Minutes](https://docs.google.com/document/d/1S6JheLK3dT3X7CjY8DIfLE5JhgVDbSTJwBXzUaeSo4U/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1FsnNVe6qpOgJrg4gOUaz7bec4PXQPnFa/view?usp=sharing)
 * November 8 - [Agenda & Minutes](https://docs.google.com/document/d/1TdPzcK1c8Swfd499VmaQOVHnJiVoHGqdePN66CVmhVs/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1hsZ1uGIhfOyJbbuB-4suq0tEPBWo25P3/view?usp=sharing)
-* December 13 - [Agenda](https://docs.google.com/document/d/14FtLbDsH8hWzqhLY13WKH69KOBuXi8d-Ck6naKwRzLA/edit?usp=sharing)
+* December 13 - [Agenda & Minutes](https://docs.google.com/document/d/14FtLbDsH8hWzqhLY13WKH69KOBuXi8d-Ck6naKwRzLA/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1szg4rhnOqEG2jrEPPiBa0kovHu9K7cjp/view?usp=sharing)
 
 ***
 
