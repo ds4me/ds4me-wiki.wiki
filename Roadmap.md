@@ -1,13 +1,3 @@
-This page contains a high-level software development roadmap for all common goods created and maintained through contributions by CoP members.
+This page contains a link to the high-level software development roadmap for all mobile tools and common goods created and maintained by the DSME community.
 
-**Status:** To be drafted in May 2018
-
-
-***
-
-
-### Current Version
-
-### Next Version
-
-### Release Schedule
+[Roadmap](https://docs.google.com/spreadsheets/d/1gqO8buHtd3_hNMaYogCwZ13YMZRv3J3lvgZedhATJ80/edit?usp=sharing) (living document)
