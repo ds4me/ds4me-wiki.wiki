@@ -29,3 +29,4 @@ WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/sp
 * June 26, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1n4RqY33evSsL4UHY2ZQLm0Jzt_ekNfqpP6nN1VBfHtg/edit?usp=sharing)
 * October 10, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1asMOrfmwk12HdM2x2Eb07Mcnnes6yz54pLOvX2G-oxs/edit?usp=sharing)
 * November 7, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1oRxqCrVS6UbycHNBkJeS7n8bjePi8n9DTEl5mDNIRG0/edit?usp=sharing)
+* January 9, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1KAgrkFU3gvtrEMN57rAHXUulbAIpWGcnxGNaE0HWCAE/edit?usp=sharing)
