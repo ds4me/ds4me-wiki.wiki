@@ -4,12 +4,12 @@ This page contains documentation relevant to implementers and links to workspace
 
 ***
 
-WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing)
+WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing) (updated January 10, 2019)
 
 ***
 ### Implementation Guidance Materials
 
-#### Materials Created by DSME Grant Partners and CoP Members
+#### Materials Created by DSME Grant Partners and COP Members
 * [DSME M&E Framework](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
 * [DRAFT Implementation Guidance Frameworks](https://docs.google.com/spreadsheets/d/1KRfrcVYwrXHS030DBZcbo_P51iAM7rJ3wg8Xk8_17Fg/edit?usp=sharing) (updated July 24, 2018)
 
