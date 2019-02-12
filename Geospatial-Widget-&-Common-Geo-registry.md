@@ -15,7 +15,7 @@ This page contains requirements documentation and links to relevant workspaces f
 
 ### 2019 Call Schedule
 
-* January 14 - [Agenda & Minutes](https://docs.google.com/document/d/1ZcUbnKNJa6Qo-Czd68cGCjA_c-wt93418WZ3UIJDvAM/edit?usp=sharing)
+* January 14 - [Agenda & Minutes](https://docs.google.com/document/d/1ZcUbnKNJa6Qo-Czd68cGCjA_c-wt93418WZ3UIJDvAM/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1n-nz9Jpj-I7q4xd2MwT329fILVUZgE6r)
 * January 28 - [Agenda & Minutes](https://docs.google.com/document/d/1a0w98DsW6VMqMoeSrogQSZiBn2V6wxVGm1Ihk0UP2dM/edit?usp=sharing)
 * February 11 - [Agenda & Minutes](https://docs.google.com/document/d/1aJqv0XpuigDH6dRsOwvCvMp7ckNsqTKeU6IE7B062SQ/edit?usp=sharing)
 * February 25
