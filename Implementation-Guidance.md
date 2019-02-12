@@ -4,7 +4,7 @@ This page contains documentation relevant to implementers and links to workspace
 
 ***
 
-WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing) (updated January 10, 2019)
+WORKING Implementation Guidance Toolkit Ideas: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing) (updated February 6, 2019)
 
 ***
 ### Implementation Guidance Materials
