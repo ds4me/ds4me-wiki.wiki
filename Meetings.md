@@ -6,7 +6,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PST / 1
 * Access Code: 702-427-317 
 
 ### 2019 Call Schedule
-* January 10 - [Agenda](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing)
+* January 10 - [Agenda & Minutes](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1x0dGrqoY6SzwLW-7hIx8VCaj399JQ10d)
 * February 14
 * March 14
 * April 11
