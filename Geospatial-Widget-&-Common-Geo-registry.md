@@ -15,32 +15,31 @@ This page contains requirements documentation and links to relevant workspaces f
 
 ### 2019 Call Schedule
 
-* January 14
-* January 28
-* February 4
-* February 18
-* March 4
-* March 18
-* April 1
-* April 15
-* April 29
-* May 13
-* May 27
-* June 10
-* June 24
-* July 8
-* July 22
-* August 5
-* August 19
-* September 2
-* September 16
-* September 30
-* October 14
-* October 28
-* November 11
-* November 25
-* December 9
-* December 23
+* January 14 - [Agenda & Minutes](https://docs.google.com/document/d/1ZcUbnKNJa6Qo-Czd68cGCjA_c-wt93418WZ3UIJDvAM/edit?usp=sharing)
+* January 28 - [Agenda & Minutes](https://docs.google.com/document/d/1a0w98DsW6VMqMoeSrogQSZiBn2V6wxVGm1Ihk0UP2dM/edit?usp=sharing)
+* February 11 - [Agenda & Minutes](https://docs.google.com/document/d/1aJqv0XpuigDH6dRsOwvCvMp7ckNsqTKeU6IE7B062SQ/edit?usp=sharing)
+* February 25
+* March 11
+* March 25
+* April 8
+* April 22
+* May 6
+* May 20
+* June 3
+* June 17
+* July 1
+* July 15
+* July 29
+* August 12
+* August 26
+* September 9
+* September 23
+* October 7
+* October 21
+* November 4
+* November 18
+* December 2
+* December 16
 
 ### 2018 Call Schedule
 
