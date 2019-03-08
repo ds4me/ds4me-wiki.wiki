@@ -1,9 +1,9 @@
-Open community calls occur once per month, every second Thursday at 8:00 PST / 11:00 EST / **16:00 UTC** / 17:00 CET / 17:00 WAT / 18:00 SAST / 19:00 EAT
+Open community calls occur once per month, every second Thursday at 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 CET / 16:00 WAT / 17:00 SAST / 18:00 EAT
 
 ### Meeting Access Details
-* Link: [https://global.gotomeeting.com/join/702427317](https://global.gotomeeting.com/join/702427317) 
-* Dial in number: +1 (669) 224-3412 
-* Access Code: 702-427-317 
+* Link: [https://vitalwave.zoom.us/j/692918627](https://vitalwave.zoom.us/j/692918627) 
+* Dial in number: +1 (646) 558-8656 
+* Access Code: 692 918 627 
 
 ### 2019 Call Schedule
 * January 10 - [Agenda & Minutes](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1x0dGrqoY6SzwLW-7hIx8VCaj399JQ10d)
