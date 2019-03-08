@@ -43,7 +43,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PDT / 1
 
 ***
 
-### 2018 DSME COP In-Person Meeting
+### 2018 DSME Community Meeting
 * **Location**: New York City 
 * **Dates**: July 23-25, 2018 
 * **Agenda**: [here](https://docs.google.com/document/d/1BVGqcdOT58TOWK5AFqklPy8oM3mzTc4q5OZEQ0av-YQ/edit?usp=sharing)
