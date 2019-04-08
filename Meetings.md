@@ -1,4 +1,4 @@
-Open community calls occur once per month, every second Thursday at 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 CET / 16:00 WAT / 17:00 SAST / 18:00 EAT
+Open community calls occur once per month, every second Thursday at 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 WAT / 17:00 CEST/SAST/CAT / 18:00 EAT
 
 ### Meeting Access Details
 * Link: [https://vitalwave.zoom.us/j/692918627](https://vitalwave.zoom.us/j/692918627) 
@@ -8,7 +8,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PDT / 1
 ### 2019 Call Schedule
 * January 10 - [Agenda & Minutes](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1x0dGrqoY6SzwLW-7hIx8VCaj399JQ10d)
 * February 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190214) | [Call Recording](https://drive.google.com/file/d/13cIz6DwDAUZazsHJzbBl53U0Be2FljfN/view?usp=sharing)
-* March 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190314) | | [Call Recording](https://drive.google.com/open?id=1qNlNYzc3q6x7r-JXhxY20gPs_RpoAN-P)
+* March 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190314) | [Call Recording](https://drive.google.com/open?id=1qNlNYzc3q6x7r-JXhxY20gPs_RpoAN-P)
 * April 11
 * May 9
 * June 13
