@@ -10,7 +10,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PDT / 1
 * February 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190214) | [Call Recording](https://drive.google.com/file/d/13cIz6DwDAUZazsHJzbBl53U0Be2FljfN/view?usp=sharing)
 * March 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190314) | [Call Recording](https://drive.google.com/open?id=1qNlNYzc3q6x7r-JXhxY20gPs_RpoAN-P)
 * April 11 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190411) | [Call Recording](https://drive.google.com/open?id=1XS56sUEBmUuwQZBfJnSnl7wlZfaddqHL)
-* May 9
+* May 9 - [Agenda](https://docs.google.com/document/d/1l5uc1GQk1MGh_gCSLSIZMUZblKus9kLDz_aAX7qVn3M/edit?usp=sharing)
 * June 13
 * July 11
 * August 8
