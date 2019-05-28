@@ -12,6 +12,9 @@ This page contains requirements documentation and links to relevant workspaces f
 * [GitHub Repository for GeoPrism Implementation of CGR Specification](https://github.com/terraframe/geoprism-geo-registry)
 
 ***
+#### Call-in Details
+* Bi-weekly on Mondays at 9:00 PDT / 12:00 EDT / *16:00 UTC* / 17:00 WAT / 18:00 CEST/SAST/CAT / 19:00 EAT
+* Link: [https://vitalwave.zoom.us/j/570977626](https://vitalwave.zoom.us/j/570977626) 
 
 ### 2019 Call Schedule
 
@@ -54,11 +57,6 @@ This page contains requirements documentation and links to relevant workspaces f
 * November 19 - [Agenda & Minutes](https://docs.google.com/document/d/1ke5noQWHlK-4uuurDMSYfEFmEvc4o1E0f2HV8JnkS4Y/edit?usp=sharing)
 * December 3 - [Agenda & Minutes](https://docs.google.com/document/d/1Qy_vm43HPXLfPRxTnzY765WPU29uxTRT4pVg_ZRLaIg/edit?usp=sharing)
 * December 17 - [Agenda & Minutes](https://docs.google.com/document/d/1uXCfZdaEyxhrYuw0RQVL2eERXUBx0Kv2d2HGnTcVEJs/edit#heading=h.9tctyxhi45i9)
-
-#### Call-in Details
-  * Link: [https://global.gotomeeting.com/join/702427317](https://global.gotomeeting.com/join/702427317) 
-  * Dial in number: +1 (669) 224-3412 
-  * Access Code: 702-427-317 
 
 ***
 
