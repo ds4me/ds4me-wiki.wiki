@@ -13,7 +13,7 @@ This page contains requirements documentation and links to relevant workspaces f
 
 ***
 #### Call-in Details
-* Bi-weekly on Mondays at 9:00 PDT / 12:00 EDT / *16:00 UTC* / 17:00 WAT / 18:00 CEST/SAST/CAT / 19:00 EAT
+* Bi-weekly on Mondays at 9:00 PDT / 12:00 EDT / **16:00 UTC** / 17:00 WAT / 18:00 CEST/SAST/CAT / 19:00 EAT
 * Link: [https://vitalwave.zoom.us/j/570977626](https://vitalwave.zoom.us/j/570977626) 
 
 ### 2019 Call Schedule
