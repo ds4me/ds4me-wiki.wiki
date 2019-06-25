@@ -10,4 +10,4 @@ WORKING Common Data Dictionary: [here](https://docs.google.com/spreadsheets/d/17
 
 ### Small Group Calls
 * June 7, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1q3PzZlbO5DopPyTGKJzdKVQpkSCQ0lrpgb4EL9hipXM/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=11CqESoWvfB_-SmW3BgRmY9VgzfUnk8To)
-* Next Call TBD
+* Jun 25, 2019 - [Open Concept Lab](https://openconceptlab.org/) Demo for DSME Community - [Call Recording](https://drive.google.com/file/d/1tC4i5G_AJjmvDXlhQiiTQ2TxJ5YFcwEC/view?usp=sharing)
