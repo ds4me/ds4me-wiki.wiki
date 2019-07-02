@@ -10,6 +10,7 @@ This page contains requirements documentation and links to relevant workspaces f
 * [GitHub Repository for GW Library](https://github.com/onaio/kujaku/issues)
 * [GitHub Repository for CGR Interface Specifications](https://github.com/terraframe/common-geo-registry-specification)
 * [GitHub Repository for GeoPrism Implementation of CGR Specification](https://github.com/terraframe/geoprism-geo-registry)
+* [Common Geo-Registry REST API Specification](https://terraframe.github.io/common-geo-registry-specification-rest-api-docs/)
 
 ***
 ### Call-in Details
