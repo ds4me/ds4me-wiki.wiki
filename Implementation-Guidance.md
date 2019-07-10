@@ -1,10 +1,11 @@
 This page contains documentation relevant to implementers and links to workspaces for collaboration on additional Implementation Guidance materials.
 
-**Status:** Input requested from community members on [Implementation Guidance Toolkit Drafts](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing). 
+**Status:** Input requested from community members on [Implementation Guidance Overview Document](https://docs.google.com/document/d/1gdxboM9hAff9O8XR8W09Up_-ZJbF6FFz7Kfv2Gb6Veo/edit?usp=sharing). 
 
 ***
 
-WORKING Implementation Guidance Toolkit: [here](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing) (updated June 5, 2019)
+[Implementation Guidance Overview Document](https://docs.google.com/document/d/1gdxboM9hAff9O8XR8W09Up_-ZJbF6FFz7Kfv2Gb6Veo/edit?usp=sharing) (WORKING, updated July 3, 2019)
+[Implementation Guidance Toolkit Ideas](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing) (RETIRED, July 3, 2019)
 
 ***
 ### Implementation Guidance Materials
