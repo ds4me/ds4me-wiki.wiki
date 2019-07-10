@@ -33,4 +33,10 @@ WORKING Implementation Guidance Toolkit: [here](https://docs.google.com/spreadsh
 * February 6, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/12PgJyNX_3oCDgwxH9aQLzmu62ZmiTEmJo4t4Xa50OYU/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1AIsY4BcSAvE7wLUzl682mno65C60xjbf)
 * March 6, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1KpoeEHl4T70yiDF3Q_arVWTTNfkyIEACIGNVR_TTMFQ/edit?usp=sharing)
 * May 8, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1c_vzGAuDVM1qktNSEDI8eveFJ7yvCcH0sxY2U6FUQoE/edit) | [Call Recording](https://drive.google.com/open?id=1xsUmq6aD1IK-x34gdFPByO4sZxBVJRu4)
-* June 5, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1NoazqwWAgBCf2KX8XjdhG-uSyeLrffsdWIQyjak0gh4/edit?usp=sharing)
+* June 12, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1NoazqwWAgBCf2KX8XjdhG-uSyeLrffsdWIQyjak0gh4/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/16__2Yku5vLcVWFRKpBpdk7D5FD7iXCOL/view?usp=sharing)
+* July 3, 2019 [Agenda & Minutes](https://docs.google.com/document/d/1-92rwDS1lZcIsbK13tR5dWG4MAom7g8bualv6ZZlGSk/edit#) | [Call Recording](https://drive.google.com/file/d/1YIdbKh3C72UZHe4RLpzjZlfbVGCL1ICi/view?usp=sharing)
+* July 31, 2019
+* September 4, 2019
+* October 2, 2019
+* November 6, 2019
+* December 4, 2019
