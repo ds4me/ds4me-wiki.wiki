@@ -17,7 +17,7 @@ Open community calls occur once per month, every second Thursday at 8:00 PDT / 1
 * September 19 - Recording of Showcase of DSME Tools and Common Goods 
 * October 10 - [Agenda and Minutes](http://bit.ly/dsme-cop-call-191010) | [Call Recording](https://drive.google.com/open?id=10FIjTohaceo9rn_4QhzcRcmEtPo4THty)
 * November 14
-* December 12
+* December 12 - [Agenda and Minutes](http://bit.ly/dsme-cop-call-191212) | [Call Recording](https://drive.google.com/file/d/1MhGj1DdmL7ckW1CX0wqWlTJdb1csoSOL/view?usp=sharing)
 
 ### 2018 Call Schedule
 * January 11 - [Agenda & Minutes](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1eHRBLRcy3Tq-_LFLMtmWczga3PR9jdF8/view?usp=sharing)
