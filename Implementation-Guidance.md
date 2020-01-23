@@ -1,21 +1,16 @@
 This page contains documentation relevant to implementers and links to workspaces for collaboration on additional Implementation Guidance materials.
 
-**Status:** Input requested from community members on [Implementation Guidance Overview Document](https://docs.google.com/document/d/1gdxboM9hAff9O8XR8W09Up_-ZJbF6FFz7Kfv2Gb6Veo/edit?usp=sharing). 
+**Status:** Published [Implementation Guidance Toolkit](https://dsme.community/implementation-guidance-toolkit/). 
 
 ***
 
-[Implementation Guidance Overview Document](https://docs.google.com/document/d/1gdxboM9hAff9O8XR8W09Up_-ZJbF6FFz7Kfv2Gb6Veo/edit?usp=sharing) (WORKING, updated July 3, 2019)
-
-[Implementation Guidance Toolkit Ideas](https://docs.google.com/spreadsheets/d/11_7K2y8coV7TLKZuN1Nf6pi_9KIPT_5gh1PmegPYlDo/edit?usp=sharing) (RETIRED, July 3, 2019)
-
-***
 ### Implementation Guidance Materials
 
 #### Materials Created by DSME Grant Partners and COP Members
-* [DSME M&E Framework](https://drive.google.com/file/d/10dyrKUDlTG0TwNMBNJo5E-YR_Hm9DS2Y/view?usp=sharing) (updated June 11, 2018)
-* [DRAFT Implementation Guidance Frameworks](https://docs.google.com/spreadsheets/d/1KRfrcVYwrXHS030DBZcbo_P51iAM7rJ3wg8Xk8_17Fg/edit?usp=sharing) (updated July 24, 2018)
+* [DSME Implementation Guidance Toolkit](https://dsme.community/implementation-guidance-toolkit/) (published December 2019)
+* [DSME M&E Framework](https://drive.google.com/open?id=10bLMKlqJuPAHH_9Hrk5Gtr2xk3WfjtVr) (updated July 2018)
 
-#### Existing Public Materials
+#### Other Public Materials
 * [MAPS Toolkit](http://www.who.int/life-course/publications/mhealth-toolkit/en/): A self-assessment framework for facilitating the growth of mHealth projects from pilot to scale.
 * [Journey to Scale](https://www.path.org/publications/files/TS_dhs_journey_to_scale.pdf)
 * [Beyond Scale](http://digitalimpactalliance.org/beyondscale/#): A collection of practical tools and guidance to support the evolution of digitally-enabled programs to achieve long-term sustainability.
