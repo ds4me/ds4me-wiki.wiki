@@ -1,9 +1,24 @@
-Open community calls occur once per month, every second Thursday at 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 WAT / 17:00 CEST/SAST/CAT / 18:00 EAT
+Open community calls occur once per month, every second Thursday at 
+* During standard time: 8:00 PST / 11:00 EST / **16:00 UTC** / 17:00 WAT / 17:00 CET / 18:00 SAST/CAT / 19:00 EAT
+* During daylight saving time: 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 WAT / 17:00 CEST / 17:00 SAST/CAT / 18:00 EAT
 
 ### Meeting Access Details
 * Link: [https://vitalwave.zoom.us/j/692918627](https://vitalwave.zoom.us/j/692918627) 
 * Dial in number: +1 (646) 558-8656 
 * Access Code: 692 918 627 
+
+### 2020 Call Schedule
+* February 13 - [Agenda](http://bit.ly/dsme-cop-call-200213)
+* March 12
+* April 9
+* May 7
+* June 11 
+* July 9 
+* August 7 
+* September 17 
+* October 8 
+* November 12 
+* December 10 
 
 ### 2019 Call Schedule
 * January 10 - [Agenda & Minutes](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1x0dGrqoY6SzwLW-7hIx8VCaj399JQ10d)
