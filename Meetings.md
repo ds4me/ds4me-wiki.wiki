@@ -8,7 +8,7 @@ Open community calls occur once per month, every second Thursday at
 * Access Code: 692 918 627 
 
 ### 2020 Call Schedule
-* February 13 - [Agenda](http://bit.ly/dsme-cop-call-200213)
+* February 13 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-200213) | [Call Recording](https://vitalwave.box.com/v/20200213-dsme-call-recording)
 * March 12
 * April 9
 * May 7
@@ -35,8 +35,8 @@ Open community calls occur once per month, every second Thursday at
 * December 12 - [Agenda and Minutes](http://bit.ly/dsme-cop-call-191212) | [Call Recording](https://drive.google.com/file/d/1MhGj1DdmL7ckW1CX0wqWlTJdb1csoSOL/view?usp=sharing)
 
 ### 2018 Call Schedule
-* January 11 - [Agenda & Minutes](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1eHRBLRcy3Tq-_LFLMtmWczga3PR9jdF8/view?usp=sharing)
-* February 8 - [Agenda & Minutes](https://docs.google.com/document/d/1nhNiqDYPPBe61sW5pCZs4VsI7TIf9MfMIqxPxJHaTZU/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1PM-n0Hl2TCKSo0qQN9Re3fBwT-Fe6dci/view?usp=sharing)
+* January 11 - [Agenda & Minutes](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20180111-dsme-call-recording)
+* February 8 - [Agenda & Minutes](https://docs.google.com/document/d/1nhNiqDYPPBe61sW5pCZs4VsI7TIf9MfMIqxPxJHaTZU/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20180208-dsme-call-recording)
 * March 8 - [Agenda & Minutes](https://docs.google.com/document/d/1lcbDKdrfOfb09x9gtNX54RdP3286Z25mcK65QjweJLg/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1svWdhQ--Eq6ZzKGEQb-1xl-EIsdpMic3/view?usp=sharing)
 * April 12 - [Agenda & Minutes](https://docs.google.com/document/d/1PcDVjue-NFDqzjeRWeQCJpU22D6-TTnUMbfLgHz6DlY/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1IkaeH6nevdllUFcRDXxB4LePKgaprfRJ/view?usp=sharing)
 * May 10 - [Agenda & Minutes](https://docs.google.com/document/d/1c973DUqORwS9vh9pZU-i0bBvLZGm-Vkfa1HKRZ8d1ug/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1QH81MVsAPQG2PzWw9fGr4q4-OyuvJtJd/view?usp=sharing)
