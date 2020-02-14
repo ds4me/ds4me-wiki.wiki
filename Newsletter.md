@@ -2,13 +2,6 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ***
 
-### Documentation and Workspaces
-
-* Newsletter Schedule: [here](https://docs.google.com/document/d/1HqMYZI4oQ_INX6Z0yVZw7sMkFxwVFkHkP87l-h-imZY/edit?usp=sharing)
-* Newsletter Submission Form: [here](https://drive.google.com/file/d/1JdawyX-_lbPibuAFFPGL-Mk__vsrHpMq/view?usp=sharing)
-
-***
-
 ### Published Editions
 
 * [January 2020 - Implementation](http://bit.ly/dsme-newsletter-jan2020)
