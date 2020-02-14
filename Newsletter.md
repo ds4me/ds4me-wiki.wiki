@@ -1,4 +1,4 @@
-This page contains links to quarterly editions of the DSME newsletter, featuring work and insights from DSME COP members. If you are interested in contributing a blurb for a future edition of the newsletter, please see the Newsletter Schedule and Newsletter Submission Form.
+This page contains links to quarterly editions of the DSME newsletter, featuring work and insights from DSME Community members. If you are interested in contributing to a future edition of the newsletter, please join a DSME Community call to share your work (see [[Meetings]]).
 
 ***
 
@@ -11,6 +11,10 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
-* [Q3 2018 - First Edition](https://drive.google.com/file/d/1TFWWJX_XTxIqx2SpSAlGTQQ089pMrZ5F/view?usp=sharing)
-* [Q4 2018 - Transitioning to a New Digital Solution](https://drive.google.com/file/d/1wI6VTzek6G_NAJnckBzIdFoVBno1tPUJ/view?usp=sharing)
-* [Q1 2019 - 2019 Targets](https://drive.google.com/file/d/1Zi2rdUynz9v86eeE3NCH9r8i79LNupsY/view?usp=sharing)
+* [January 2020 - Implementation](http://bit.ly/dsme-newsletter-jan2020)
+* [December 2019 - End of Year Achievements](http://bit.ly/dsme-newsletter-dec2019)
+* [September 2019 - Community Value](http://bit.ly/dsme-newsletter-sep2019)
+* [Q2 2019 - Algorithms](http://bit.ly/dsme-newsletter-2019q2)
+* [Q1 2019 - 2019 Targets](http://bit.ly/dsme-newsletter-2019q1)
+* [Q4 2018 - Transitioning to a New Digital Solution](http://bit.ly/dsme-newsletter-q4-2018)
+* [Q3 2018 - First Edition](http://bit.ly/dsme-newsletter-q3-2018)
