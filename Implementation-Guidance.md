@@ -1,6 +1,6 @@
 This page contains documentation relevant to implementers and links to workspaces for collaboration on additional Implementation Guidance materials.
 
-**Status:** Published ([Implementation Guidance Toolkit](https://dsme.community/implementation-guidance-toolkit/)) 
+**Status:** Published ([Implementation Guidance Toolkit](https://dsme.community/implementation-guidance-toolkit/)) (December 6, 2019)
 
 ***
 
@@ -31,4 +31,4 @@ This page contains documentation relevant to implementers and links to workspace
 * March 6, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1KpoeEHl4T70yiDF3Q_arVWTTNfkyIEACIGNVR_TTMFQ/edit?usp=sharing)
 * May 8, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1c_vzGAuDVM1qktNSEDI8eveFJ7yvCcH0sxY2U6FUQoE/edit) 
 * June 12, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1NoazqwWAgBCf2KX8XjdhG-uSyeLrffsdWIQyjak0gh4/edit?usp=sharing)
-* July 3, 2019 [Agenda & Minutes](https://docs.google.com/document/d/1-92rwDS1lZcIsbK13tR5dWG4MAom7g8bualv6ZZlGSk/edit#) 
+* July 3, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1-92rwDS1lZcIsbK13tR5dWG4MAom7g8bualv6ZZlGSk/edit#) 
