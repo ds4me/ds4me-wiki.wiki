@@ -2,7 +2,7 @@ The page includes descriptions of all platforms used for collaboration, their sp
 
 ### GitHub
 * This wiki for hosting CoP process and policy documentation, requirements documentation, reference materials, and links to relevant reference technologies: [here](https://github.com/ds4me/ds4me-wiki/wiki/)
-* Repositories for common goods (to be created)
+* Repositories for common goods (see [[Geospatial Widget & Common Geo-registry]], [[Implementation Guidance]], and [[Common Data Dictionary]])
 
 ### Slack
 * Channels for general announcements and questions, and for small working groups: [http://bit.ly/dsme-slack](http://bit.ly/dsme-slack)
@@ -10,5 +10,5 @@ The page includes descriptions of all platforms used for collaboration, their sp
 ### Google Docs
 * Platform for facilitating meetings, and collaborating on working drafts for requirements documentation
 
-### GoToMeeting
+### Zoom
 * Platform for hosting calls (see [[Meetings]])
