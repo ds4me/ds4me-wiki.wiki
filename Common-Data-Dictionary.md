@@ -1,13 +1,8 @@
-This page contains requirements documentation and links to relevant workspaces for collaboration on the Common Data Dictionary common good.
+This page contains requirements documentation and links to relevant workspaces for collaboration on the Common Data Dictionary (CDD) common good.
 
-**Status:** Governance structure, objectives, and meeting cadence for this small group now being developed by contributing community of practice members 
-
-***
-
-WORKING Common Data Dictionary: [here](https://docs.google.com/spreadsheets/d/17THu8uJLhY8RW30JcHM2kRWlLK2tjvP6vsG0hO2AtPc/edit?usp=sharing)
+**Status:** First version of the CDD released for review (September 2019): [here](https://openconceptlab.org/orgs/DSME-CDD/sources/CDD/concepts/)
 
 ***
 
-### Small Group Calls
-* June 7, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1q3PzZlbO5DopPyTGKJzdKVQpkSCQ0lrpgb4EL9hipXM/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=11CqESoWvfB_-SmW3BgRmY9VgzfUnk8To)
-* Jun 25, 2019 - [Open Concept Lab](https://openconceptlab.org/) Demo for DSME Community - [Call Recording](https://drive.google.com/file/d/1tC4i5G_AJjmvDXlhQiiTQ2TxJ5YFcwEC/view?usp=sharing)
+Spreadsheet version of CDD: [here](https://docs.google.com/spreadsheets/d/17THu8uJLhY8RW30JcHM2kRWlLK2tjvP6vsG0hO2AtPc/edit?usp=sharing)
+
