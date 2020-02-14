@@ -1,6 +1,6 @@
 This page contains requirements documentation and links to relevant workspaces for collaboration on the Geospatial Widget (GW) and Common Geo-registry (CGR) common goods.
 
-**Status:** Development of GW, CGR, and integration testing with mobile host applications underway
+**Status:** Development of GW and CGR as part of the DSME project has been completed. Ongoing development of both common goods continues by their respective contributors. Please see their GitHub repositories for additional information.
 
 ***
 
@@ -17,9 +17,23 @@ This page contains requirements documentation and links to relevant workspaces f
 * Bi-weekly on Mondays at 9:00 PDT / 12:00 EDT / **16:00 UTC** / 17:00 WAT / 18:00 CEST/SAST/CAT / 19:00 EAT
 * Link: [https://vitalwave.zoom.us/j/570977626](https://vitalwave.zoom.us/j/570977626) 
 
+### 2020 Call Schedule
+
+* February 10 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.eeqb6hwmve6u)
+* March 9
+* April 13
+* May 11
+* June 7
+* July 13
+* August 10
+* September 14
+* October 12
+* November 9
+* December 14
+
 ### 2019 Call Schedule
 
-* January 14 - [Agenda & Minutes](https://docs.google.com/document/d/1ZcUbnKNJa6Qo-Czd68cGCjA_c-wt93418WZ3UIJDvAM/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1n-nz9Jpj-I7q4xd2MwT329fILVUZgE6r)
+* January 14 - [Agenda & Minutes](https://docs.google.com/document/d/1ZcUbnKNJa6Qo-Czd68cGCjA_c-wt93418WZ3UIJDvAM/edit?usp=sharing) 
 * January 28 - [Agenda & Minutes](https://docs.google.com/document/d/1a0w98DsW6VMqMoeSrogQSZiBn2V6wxVGm1Ihk0UP2dM/edit?usp=sharing)
 * February 11 - [Agenda & Minutes](https://docs.google.com/document/d/1aJqv0XpuigDH6dRsOwvCvMp7ckNsqTKeU6IE7B062SQ/edit?usp=sharing)
 * February 25 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.jsrxq56c4uu2)
@@ -28,28 +42,22 @@ This page contains requirements documentation and links to relevant workspaces f
 * April 8 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.i8zzft4wxlar)
 * May 6 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.mv1w77ppcga2)
 * May 20 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.6yzfpbq7llzm)
-* June 3 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.kt472kr0xs7t) | [Call Recording](https://drive.google.com/file/d/1paVC6wFG_wkKwyrzahIP41oDqPwNL7fM/view?usp=sharing)
-* June 17 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.abwn8fhzyzz4) | [Call Recording](https://drive.google.com/file/d/1vfHAH4R0KOkXXOMfavNu6hto4EsIT3zN/view?usp=sharing)
-* July 1 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.t2krsvh8rfe0) | [Call Recording](https://drive.google.com/file/d/163wT_76jhf4At5XQnpfhpnktU2EFoLl6/view?usp=sharing)
-* July 15 - [Agenda](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.c4onlxpiddr7)
-* July 29
-* August 12
-* August 26
-* September 9
-* September 23
-* October 7
-* October 21
-* November 4
-* November 18
-* December 2
-* December 16
+* June 3 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.kt472kr0xs7t)
+* June 17 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.abwn8fhzyzz4) 
+* July 1 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.t2krsvh8rfe0)
+* July 15 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.c4onlxpiddr7)
+* August 12 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.1dj3jeeb1vjd)
+* September 9 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.tum9ypkz38h)
+* October 14 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.1r9tkoz4s7ro)
+* November 11 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.cm8a0lnzqeb0)
+* December 9 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.qo310ax5dp7a)
 
 ### 2018 Call Schedule
 
 * February 16 - [Agenda & Minutes](https://docs.google.com/document/d/1dRnTyUAsnev1bj6ckjCvjx3ukbNnx0hkLfP5cOwTyuU/edit?usp=sharing)
-* March 2 - [Agenda & Minutes](https://docs.google.com/document/d/1REufVjHqKnFCo7ne-7NJF7Gbmdh0TLFpsKQxqUXYMjE/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1j3fMLZfsSaYbb2xWNVSJWoEgrt4zmuNM/view?usp=sharing)
-* August 13 - [Agenda & Minutes](https://docs.google.com/document/d/1ubmLQqMFCh8_aQJ4v0BT-7iIOfrRDvVWB6UBV224x3k/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/1wsKUCUmfQXYraZAoYftC_m_B6ZeGEKm6/view?usp=sharing)
-* August 27 - [Agenda & Minutes](https://docs.google.com/document/d/1-ZNMYRBTQPhJkr1ue-hQ4ia3pw_hB8wDgCYeHCYt8OE/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=19661CmtAHQVxIxeG-nh2k84m6I3D-3iQ)
+* March 2 - [Agenda & Minutes](https://docs.google.com/document/d/1REufVjHqKnFCo7ne-7NJF7Gbmdh0TLFpsKQxqUXYMjE/edit?usp=sharing)
+* August 13 - [Agenda & Minutes](https://docs.google.com/document/d/1ubmLQqMFCh8_aQJ4v0BT-7iIOfrRDvVWB6UBV224x3k/edit?usp=sharing)
+* August 27 - [Agenda & Minutes](https://docs.google.com/document/d/1-ZNMYRBTQPhJkr1ue-hQ4ia3pw_hB8wDgCYeHCYt8OE/edit?usp=sharing)
 * September 10 - [Agenda & Minutes](https://docs.google.com/document/d/1DvjN4Mv_DErYBNZb-0E7_g9G48_o2h09B-tYrD9hhLM/edit?usp=sharing)
 * September 24 - [Agenda & Minutes](https://docs.google.com/document/d/1CY7D224z8H8PDYDJ13jNNMQCO3ZMHajZv172avJZ-xw/edit?usp=sharing)
 * October 8 - [Agenda & Minutes](https://docs.google.com/document/d/1Qkm_vd3Ev5ZvqsaR91SEiOCt4jAnd3TP38kA_nyOvGc/edit?usp=sharing)
