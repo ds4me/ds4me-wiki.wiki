@@ -25,5 +25,5 @@
 **Reference Documentation**
 * Guiding Documents
 * [[Reference Technologies]]
-* Implementation Guides
+* [Implementation Guides](https://dsme.community/implementation-guidance-toolkit/)
 * Training Guides
