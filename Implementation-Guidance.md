@@ -27,13 +27,8 @@ This page contains documentation relevant to implementers and links to workspace
 * October 10, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1asMOrfmwk12HdM2x2Eb07Mcnnes6yz54pLOvX2G-oxs/edit?usp=sharing)
 * November 7, 2018 - [Agenda & Minutes](https://docs.google.com/document/d/1oRxqCrVS6UbycHNBkJeS7n8bjePi8n9DTEl5mDNIRG0/edit?usp=sharing)
 * January 9, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1KAgrkFU3gvtrEMN57rAHXUulbAIpWGcnxGNaE0HWCAE/edit?usp=sharing)
-* February 6, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/12PgJyNX_3oCDgwxH9aQLzmu62ZmiTEmJo4t4Xa50OYU/edit?usp=sharing) | [Call Recording](https://drive.google.com/open?id=1AIsY4BcSAvE7wLUzl682mno65C60xjbf)
+* February 6, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/12PgJyNX_3oCDgwxH9aQLzmu62ZmiTEmJo4t4Xa50OYU/edit?usp=sharing) 
 * March 6, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1KpoeEHl4T70yiDF3Q_arVWTTNfkyIEACIGNVR_TTMFQ/edit?usp=sharing)
-* May 8, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1c_vzGAuDVM1qktNSEDI8eveFJ7yvCcH0sxY2U6FUQoE/edit) | [Call Recording](https://drive.google.com/open?id=1xsUmq6aD1IK-x34gdFPByO4sZxBVJRu4)
-* June 12, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1NoazqwWAgBCf2KX8XjdhG-uSyeLrffsdWIQyjak0gh4/edit?usp=sharing) | [Call Recording](https://drive.google.com/file/d/16__2Yku5vLcVWFRKpBpdk7D5FD7iXCOL/view?usp=sharing)
-* July 3, 2019 [Agenda & Minutes](https://docs.google.com/document/d/1-92rwDS1lZcIsbK13tR5dWG4MAom7g8bualv6ZZlGSk/edit#) | [Call Recording](https://drive.google.com/file/d/1YIdbKh3C72UZHe4RLpzjZlfbVGCL1ICi/view?usp=sharing)
-* July 31, 2019
-* September 4, 2019
-* October 2, 2019
-* November 6, 2019
-* December 4, 2019
+* May 8, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1c_vzGAuDVM1qktNSEDI8eveFJ7yvCcH0sxY2U6FUQoE/edit) 
+* June 12, 2019 - [Agenda & Minutes](https://docs.google.com/document/d/1NoazqwWAgBCf2KX8XjdhG-uSyeLrffsdWIQyjak0gh4/edit?usp=sharing)
+* July 3, 2019 [Agenda & Minutes](https://docs.google.com/document/d/1-92rwDS1lZcIsbK13tR5dWG4MAom7g8bualv6ZZlGSk/edit#) 
