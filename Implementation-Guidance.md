@@ -1,6 +1,6 @@
 This page contains documentation relevant to implementers and links to workspaces for collaboration on additional Implementation Guidance materials.
 
-**Status:** Published ([Implementation Guidance Toolkit](https://dsme.community/implementation-guidance-toolkit/)) (December 6, 2019)
+**Status:** Published (December 2019): [Implementation Guidance Toolkit](https://dsme.community/implementation-guidance-toolkit/)
 
 ***
 
