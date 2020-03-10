@@ -4,6 +4,7 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
+* [February 2020 - Data Science for Decision Making](http://bit.ly/dsme-newsletter-feb2020)
 * [January 2020 - Implementation](http://bit.ly/dsme-newsletter-jan2020)
 * [December 2019 - End of Year Achievements](http://bit.ly/dsme-newsletter-dec2019)
 * [September 2019 - Community Value](http://bit.ly/dsme-newsletter-sep2019)
