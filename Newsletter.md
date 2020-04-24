@@ -4,6 +4,8 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
+* [April 2020 - COVID-19 Response](http://bit.ly/dsme-newsletter-apr2020)
+* [March 2020 - AI and Machine Learning Tools](http://bit.ly/dsme-newsletter-mar2020)
 * [February 2020 - Data Science for Decision Making](http://bit.ly/dsme-newsletter-feb2020)
 * [January 2020 - Implementation](http://bit.ly/dsme-newsletter-jan2020)
 * [December 2019 - End of Year Achievements](http://bit.ly/dsme-newsletter-dec2019)
