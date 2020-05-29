@@ -17,7 +17,7 @@ Open community calls occur once per month, every second Thursday at
 * June 11 
 * July 9 
 * August 7 
-* September 17 
+* September 10 
 * October 8 
 * November 12 
 * December 10 
