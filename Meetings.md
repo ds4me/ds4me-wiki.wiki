@@ -15,7 +15,7 @@ Open community calls occur once per month, every second Thursday at
 * April 9 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200409) | [Call Recording](https://vitalwave.box.com/v/20200409-dsme-call-recording)
 * May 7 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200507) | [Call Recording](https://vitalwave.box.com/v/20200507-dsme-call-recording)
 * June 11 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200611) | [Call Recording](https://vitalwave.box.com/v/20200611-dsme-call-recording)
-* July 9 
+* July 9 - [Agenda](https://bit.ly/dsme-cop-call-200709)
 * August 13 
 * September 10 
 * October 8 
