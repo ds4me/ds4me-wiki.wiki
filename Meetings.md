@@ -24,6 +24,11 @@ Open community calls occur once per month, every second Thursday at
 
 ***
 
+### 2020 Virtual DSME Community Meeting
+* **Tentative Session Dates**: September 10-October 1, 2020
+
+***
+
 ### 2019 Call Schedule
 * January 10 - [Agenda & Minutes](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20190110-dsme-call-recording)
 * February 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190214) | [Call Recording](https://vitalwave.box.com/v/20190214-dsme-call-recording)
