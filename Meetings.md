@@ -26,6 +26,7 @@ Open community calls occur once per month, every second Thursday at
 
 ### 2020 Virtual DSME Community Meeting
 * **Tentative Session Dates**: September 10-October 1, 2020
+* Agenda(https://bit.ly/2020dsme-agenda)
 
 ***
 
