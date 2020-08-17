@@ -1,4 +1,4 @@
-This page contains information and links to relevant details on DHIS2.
+This page contains information and links to relevant details on [DHIS2](https://www.dhis2.org/).
 
 ***
 
