@@ -10,7 +10,11 @@ This page contains information and links to relevant details on [Reveal](https:/
 
 ***
 
-### Relevant Public Materials
+### Briefing Documents
 
-* [Reveal IRS Documentation](https://drive.google.com/drive/folders/1hRVTVa9frxaQplF6o08RnX50nIxWZQme)
 * [Reveal Collaboration](https://bit.ly/reveal-collaboration-aug2020): Akros is integrating GRID3 (Geo-Referenced Infrastructure and Demographic Data for Development) settlement data into the Reveal platform. The link contains information about a recent collaboration in Zambia. 
+
+***
+
+### User Guides and Technical Documentation 
+* [Reveal IRS Documentation](https://drive.google.com/drive/folders/1hRVTVa9frxaQplF6o08RnX50nIxWZQme)
