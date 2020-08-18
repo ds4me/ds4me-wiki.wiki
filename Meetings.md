@@ -26,8 +26,18 @@ Open community calls occur once per month, every second Thursday at
 
 ### 2020 DSME Community Meeting
 * **Location**: Virtual
-* **Session Dates**: September 10-October 1, 2020
+* **Session Dates**: September 10-October 1, 2020 (all sessions occur at 15:00 UTC) 
 * **Agenda**: [here](https://bit.ly/2020dsme-agenda)
+
+| Session | Date |
+| --- | --- |
+| Plenary: Opening Session | September 10 |
+| DSME Tool Pilot Results (Part 1: Case Notification and Investigation) | September 15 |
+| DSME Tool Pilot Results (Part 2: Focus Investigation and IRS) | September 17 |
+| DSME Common Goods and OSS Tool Sustainability | September 22 |
+| Malaria Data Management Best Practices) | September 24 |
+| Expanding the Digital Solution Ecosystem for Malaria  | September 29 |
+| Plenary: Closing Session  | October 1 |
 
 ***
 
