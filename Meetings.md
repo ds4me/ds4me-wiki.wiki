@@ -35,7 +35,7 @@ Open community calls occur once per month, every second Thursday at
 | DSME Tool Pilot Results (Part 1: Case Notification and Investigation) | September 15 |
 | DSME Tool Pilot Results (Part 2: Focus Investigation and IRS) | September 17 |
 | DSME Common Goods and OSS Tool Sustainability | September 22 |
-| Malaria Data Management Best Practices) | September 24 |
+| Malaria Data Management Best Practices | September 24 |
 | Expanding the Digital Solution Ecosystem for Malaria  | September 29 |
 | Plenary: Closing Session  | October 1 |
 
