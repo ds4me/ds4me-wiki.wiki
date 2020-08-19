@@ -17,8 +17,7 @@ Open community calls occur once per month, every second Thursday at
 * June 11 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200611) | [Call Recording](https://vitalwave.box.com/v/20200611-dsme-call-recording)
 * July 9 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200709) | [Call Recording](https://vitalwave.box.com/v/20200709-dsme-call-recording)
 * August 13 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200813) | [Call Recording](https://vitalwave.box.com/v/20200813-dsme-call-recording)
-* September 10 
-* October 1 
+* September / October - see [2020 DSME Community Meeting](https://github.com/ds4me/ds4me-wiki/wiki/Meetings#2020-dsme-community-meeting) below
 * November 12 
 * December 10 
 
