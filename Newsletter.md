@@ -4,6 +4,9 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
+* [August 2020 - DHIS2 Android developments](https://bit.ly/dsme-newsletter-aug2020)
+* [July 2020 - Reveal Upgrades](https://bit.ly/dsme-newsletter-jul2020)
+* [June 2020 - Data Repositories](https://bit.ly/dsme-newsletter-jun2020)
 * [May 2020 - Data Visualization](https://bit.ly/dsme-newsletter-may2020)
 * [April 2020 - COVID-19 Response](http://bit.ly/dsme-newsletter-apr2020)
 * [March 2020 - AI and Machine Learning Tools](http://bit.ly/dsme-newsletter-mar2020)
