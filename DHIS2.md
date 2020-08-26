@@ -2,6 +2,12 @@ This page contains information and links to relevant details on [DHIS2](https://
 
 ***
 
+### DHIS2 Overview
+
+DHIS2 is a free, open-source software platform for collecting, analyzing, visualizing and sharing data. The DHIS2 data model supports both aggregate and individual-level data--including features for monitoring and following up with individual people or entities over time--and data entry via the DHIS2 web portal, mobile Android app, or direct import.
+
+***
+
 ### DSME Showcases
 
 * [Demonstrating new functionalities of the DHIS2 Android release](https://vimeo.com/447556465): Jose Muñoz, Tech Coordinator at University of Oslo, showcased recent updates to the DHIS2 Android app and demonstrated new functionalities from the recent release, during the DSME Community call on August 13, 2020. 
