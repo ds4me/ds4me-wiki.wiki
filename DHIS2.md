@@ -4,7 +4,7 @@ This page contains information and links to relevant details on [DHIS2](https://
 
 ### DHIS2 Overview
 
-DHIS2 is a free, open-source software platform for collecting, analyzing, visualizing and sharing data. The DHIS2 data model supports both aggregate and individual-level data--including features for monitoring and following up with individual people or entities over time--and data entry via the DHIS2 web portal, mobile Android app, or direct import.
+DHIS2 is a free, open-source software platform for collecting, analyzing, visualizing and sharing data. The DHIS2 data model supports both aggregate and individual-level data-- including features for monitoring and following up with individual people or entities over time--and data entry via the DHIS2 web portal, mobile Android app, or direct import.
 
 ***
 
