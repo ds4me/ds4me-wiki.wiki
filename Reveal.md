@@ -2,6 +2,12 @@ This page contains information and links to relevant details on [Reveal](https:/
 
 ***
 
+### Reveal Overview
+
+Reveal is an open-source platform that uses spatial intelligence to drive delivery of life-saving interventions, ensuring no one is missed. Field workers and managers rely on Reveal's detailed household and community maps, protocols, and data-collection and use the platform to plan, implement, and adjust interventions so that they achieve the greatest impact. The consortium behind Reveal brings powerful algorithms and analytics, software development, and vast implementation experience to redefine precision and to drive cost-effective, optimised impact.
+
+***
+
 ### DSME Showcases
 
 * [Overview of Reveal](https://vimeo.com/438634484): Anna Winters, CEO of Akros, provided a high level overview of Reveal and shared recent updates, including: benefits of Reveal, use cases, and examples in the field, during the DSME Community call on July 9, 2020. 
