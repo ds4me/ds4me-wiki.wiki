@@ -6,6 +6,8 @@ This page contains information and links to relevant details on [DHIS2](https://
 
 DHIS2 is a free, open-source software platform for collecting, analyzing, visualizing and sharing data. The DHIS2 data model supports both aggregate and individual-level data--including features for monitoring and following up with individual people or entities over time--and data entry via the DHIS2 web portal, mobile Android app, or direct import.
 
+The DSME investment in DHIS2 targets features that are specifically required by malaria elimination programs, but are designed to be generic and applicable to many other use cases and developed as core features and functionality in the DHIS2 platform.
+
 ***
 
 ### DSME Showcases
