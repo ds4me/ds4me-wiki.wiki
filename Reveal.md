@@ -16,10 +16,11 @@ Reveal is an open-source platform that uses spatial intelligence to drive delive
 
 ***
 
-### Briefing Documents
+### Briefing Documents and Videos
 
 * [Reveal Collaboration](https://bit.ly/reveal-collaboration-aug2020): Akros is integrating GRID3 (Geo-Referenced Infrastructure and Demographic Data for Development) settlement data into the Reveal platform. The link contains information about a recent collaboration in Zambia. 
-* [Reveal Summary](http://bit.ly/Reveal-summary-mar2020): Reveal summary document, providing an overview of results, architecture, and deployment.  
+* [Reveal Summary](http://bit.ly/Reveal-summary-mar2020): Reveal summary document, providing an overview of results, architecture, and deployment.
+* [Reveal Video](https://drive.google.com/file/d/1X-XV9FgXkhCwI15H4PINsnfMhNiTn4fU/view): Presentation developed for the 2020 Global Digital Development Forum. 
 
 ***
 
