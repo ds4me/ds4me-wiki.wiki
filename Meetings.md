@@ -27,6 +27,8 @@ Open community calls occur once per month, every second Thursday at
 * **Location**: Virtual
 * **Session Dates**: September 10-October 1, 2020 (all sessions occur at 15:00 UTC) 
 * **Agenda**: [here](https://bit.ly/2020dsme-agenda)
+* **Slides**: [here](http://bit.ly/2020dsme-slides)
+* **Resources**: [here](http://bit.ly/2020dsme-resources)
 
 | Session | Date |
 | --- | --- |
