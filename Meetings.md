@@ -32,7 +32,7 @@ Open community calls occur once per month, every second Thursday at
 
 | Session | Date |
 | --- | --- |
-| Plenary: Opening Session | September 10 |
+| Plenary: Opening Session | [Call Recording](https://vitalwave.box.com/v/20200910-dsme-call-recording)| September 10 |
 | DSME Tool Pilot Results (Part 1: Case Notification and Investigation) | September 15 |
 | DSME Tool Pilot Results (Part 2: Focus Investigation and IRS) | September 17 |
 | DSME Common Goods and OSS Tool Sustainability | September 22 |
