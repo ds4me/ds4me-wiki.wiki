@@ -36,7 +36,7 @@ Open community calls occur once per month, every second Thursday at
 | DSME Tool Pilot Results (Part 1: Case Notification and Investigation) | September 15 | [Call Recording](https://vitalwave.box.com/v/20200915-dsme-call-recording)
 | DSME Tool Pilot Results (Part 2: Focus Investigation and IRS) | September 17 | [Call Recording](https://vitalwave.box.com/v/20200917-dsme-call-recording)
 | DSME Common Goods and OSS Tool Sustainability | September 22 | [Call Recording](https://vitalwave.box.com/v/20200922-dsme-call-recording)
-| Malaria Data Management Best Practices | September 24 |
+| Malaria Data Management Best Practices | September 24 | [Call Recording](https://vitalwave.box.com/v/20200924-dsme-call-recording)
 | Expanding the Digital Solution Ecosystem for Malaria  | September 29 |
 | Plenary: Closing Session  | October 1 |
 
