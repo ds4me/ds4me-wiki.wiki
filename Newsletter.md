@@ -4,7 +4,7 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
-* [October 2020 - DSME Community Meeting Feedback]
+* [October 2020 - DSME Community Meeting Feedback](http://bit.ly/dsme-newsletter-oct2020)
 * [September 2020 - DSME Community Meeting Update](http://bit.ly/dsme-newsletter-sep2020)
 * [August 2020 - DHIS2 Android Developments](https://bit.ly/dsme-newsletter-aug2020)
 * [July 2020 - Reveal Upgrades](https://bit.ly/dsme-newsletter-jul2020)
