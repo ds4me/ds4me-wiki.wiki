@@ -4,6 +4,7 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
+* [November 2020 - Data Analytics](https://bit.ly/dsme-newsletter-nov2020)
 * [October 2020 - DSME Community Meeting Feedback](http://bit.ly/dsme-newsletter-oct2020)
 * [September 2020 - DSME Community Meeting Update](http://bit.ly/dsme-newsletter-sep2020)
 * [August 2020 - DHIS2 Android Developments](https://bit.ly/dsme-newsletter-aug2020)
