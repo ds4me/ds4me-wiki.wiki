@@ -7,6 +7,22 @@ Open community calls occur once per month, every second Thursday at
 * Dial in number: +1 (646) 558-8656 
 * Access Code: 692 918 627 
 
+***
+
+###2021 Call Schedule
+
+* February 11
+* March 11
+* April 8
+* May 13
+* June 10
+* July 8
+* August 12
+* September 9
+* October 14
+* November 11
+* December 9
+
 *** 
 
 ### 2020 Call Schedule
