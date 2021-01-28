@@ -3,9 +3,7 @@ Open community calls occur once per month, every second Thursday at
 * During daylight saving time: 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 WAT / 17:00 CEST / 17:00 SAST/CAT / 18:00 EAT
 
 ### Meeting Access Details
-* Link: [https://vitalwave.zoom.us/j/692918627](https://vitalwave.zoom.us/j/692918627) 
-* Dial in number: +1 (646) 558-8656 
-* Access Code: 692 918 627 
+* Link: [https://vitalwave.zoom.us/meeting/register/tJ0kfuihrDIiHdcvjHRqSGXgJelGZ4EKuTpG](https://vitalwave.zoom.us/meeting/register/tJ0kfuihrDIiHdcvjHRqSGXgJelGZ4EKuTpG) 
 
 ***
 
