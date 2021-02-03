@@ -2,6 +2,9 @@ Open community calls occur once per month, every second Thursday at
 * During standard time: 8:00 PST / 11:00 EST / **16:00 UTC** / 17:00 WAT / 17:00 CET / 18:00 SAST/CAT / 19:00 EAT
 * During daylight saving time: 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 WAT / 17:00 CEST / 17:00 SAST/CAT / 18:00 EAT
 
+### Meeting Access Details
+* Link: [https://vitalwave.zoom.us/meeting/register/tJ0kfuihrDIiHdcvjHRqSGXgJelGZ4EKuTpG](https://vitalwave.zoom.us/meeting/register/tJ0kfuihrDIiHdcvjHRqSGXgJelGZ4EKuTpG) 
+
 ***
 
 ### 2021 Call Schedule
