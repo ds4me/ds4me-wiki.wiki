@@ -9,7 +9,7 @@ Open community calls occur once per month, every second Thursday at
 
 ### 2021 Call Schedule
 
-* February 11
+* February 11 - [Agenda](http://bit.ly/dsme-cop-call-210211)
 * March 11
 * April 8
 * May 13
