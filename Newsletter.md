@@ -4,6 +4,7 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
+* [March 2021 - Interactive Databases for Malaria](http://bit.ly/dsme-newsletter-mar2021)
 * [February 2021 - Mapping Malaria Data](http://bit.ly/dsme-newsletter-feb2021)
 * [November 2020 - Data Analytics](https://bit.ly/dsme-newsletter-nov2020)
 * [October 2020 - DSME Community Meeting Feedback](http://bit.ly/dsme-newsletter-oct2020)
