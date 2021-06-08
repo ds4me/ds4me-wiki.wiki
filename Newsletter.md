@@ -4,7 +4,7 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
-*[June 2021 - OpenSRP Integrations and Microplanning Applications](https://mailchi.mp/88d57d74530a/dsme-newsletter-jun2021)
+* [June 2021 - OpenSRP Integrations and Microplanning Applications](https://mailchi.mp/88d57d74530a/dsme-newsletter-jun2021)
 * [May 2021 - Digital Tools for Entomological Surveillance and Vector Control Interventions](http://mailchi.mp/ed8f41cadf0c/dsme-newsletter-may2021)
 * [March 2021 - Interactive Databases for Malaria](http://bit.ly/dsme-newsletter-mar2021)
 * [February 2021 - Mapping Malaria Data](http://bit.ly/dsme-newsletter-feb2021)
