@@ -4,6 +4,7 @@ This page contains links to quarterly editions of the DSME newsletter, featuring
 
 ### Published Editions
 
+* [October 2021 - Expanding the Digital Solution Ecosystem for Malaria](https://mailchi.mp/7b122271dd7f/dsme-newsletter-oct2021)
 * [July 2021 - Tools for Predictive Analytics](https://mailchi.mp/2a59e8bb240d/dsme-newsletter-jun2021-6194857)
 * [June 2021 - OpenSRP Integrations and Microplanning Applications](https://mailchi.mp/88d57d74530a/dsme-newsletter-jun2021)
 * [May 2021 - Digital Tools for Entomological Surveillance and Vector Control Interventions](http://mailchi.mp/ed8f41cadf0c/dsme-newsletter-may2021)
