@@ -1,6 +1,7 @@
 **[[Home]]**
 * [[Background]]
 * [[Newsletter]]
+* [Showcase Videos](https://archive.org/details/@dsme1)
 * [[Meetings]]
 * [[Member Commitments]]
 * [[Member List]]
@@ -20,12 +21,9 @@
 * [[Request for Proposals]]
 * [[Selection Criteria]]
 * [[Mobile Tools Timeline]]
-* Mobile Tools Summary
 * [[DHIS2]]
 * [[Reveal]]
 
 **Reference Documentation**
-* Guiding Documents
 * [[Reference Technologies]]
 * [Implementation Guides](https://dsme.community/implementation-guidance-toolkit/)
-* Training Guides
