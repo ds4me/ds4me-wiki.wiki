@@ -1,13 +1,8 @@
-Open community calls occur once per month, every second Thursday at 
-* During standard time: 8:00 PST / 11:00 EST / **16:00 UTC** / 17:00 WAT / 17:00 CET / 18:00 SAST/CAT / 19:00 EAT
-* During daylight saving time: 8:00 PDT / 11:00 EDT / **15:00 UTC** / 16:00 WAT / 17:00 CEST / 17:00 SAST/CAT / 18:00 EAT
-
-### Meeting Access Details
-* Link: [https://vitalwave.zoom.us/meeting/register/tJ0kfuihrDIiHdcvjHRqSGXgJelGZ4EKuTpG](https://vitalwave.zoom.us/meeting/register/tJ0kfuihrDIiHdcvjHRqSGXgJelGZ4EKuTpG) 
+This page contains historical meeting materials and recordings for all DSME Community meetings held under the DSME grant (2018-2021)
 
 ***
 
-### 2021 Call Schedule
+### 2021 Calls
 
 * February 11 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-210211) | [Call Recording](https://vitalwave.box.com/v/20210211-dsme-call-recording)
 * March 11 - [Agenda & Minutes](http://bit.ly/dsme-cop-call210311) | [Call Recording](https://vitalwave.box.com/v/20210311-dsme-call-recording)
@@ -19,7 +14,7 @@ Open community calls occur once per month, every second Thursday at
 
 *** 
 
-### 2020 Call Schedule
+### 2020 Calls
 * February 13 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-200213) | [Call Recording](https://vitalwave.box.com/v/20200213-dsme-call-recording)
 * March 12 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-200312) | [Call Recording](https://vitalwave.box.com/v/20200312-dsme-call-recording)
 * April 9 - [Agenda & Minutes](https://bit.ly/dsme-cop-call-200409) | [Call Recording](https://vitalwave.box.com/v/20200409-dsme-call-recording)
@@ -52,7 +47,7 @@ Open community calls occur once per month, every second Thursday at
 
 ***
 
-### 2019 Call Schedule
+### 2019 Calls
 * January 10 - [Agenda & Minutes](https://docs.google.com/document/d/1ij3ZBS4yvVxoCsd7alMJdgGXVb1FumUcfYNwYpto114/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20190110-dsme-call-recording)
 * February 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190214) | [Call Recording](https://vitalwave.box.com/v/20190214-dsme-call-recording)
 * March 14 - [Agenda & Minutes](http://bit.ly/dsme-cop-call-190314) | [Call Recording](https://vitalwave.box.com/v/20190314-dsme-call-recording)
@@ -75,7 +70,7 @@ Open community calls occur once per month, every second Thursday at
 
 ***
 
-### 2018 Call Schedule
+### 2018 Calls
 * January 11 - [Agenda & Minutes](https://docs.google.com/document/d/1YSsjuaLPOee_GprSfEBc9vjenw7xSwfAGwCsF8sZWDA/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20180111-dsme-call-recording)
 * February 8 - [Agenda & Minutes](https://docs.google.com/document/d/1nhNiqDYPPBe61sW5pCZs4VsI7TIf9MfMIqxPxJHaTZU/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20180208-dsme-call-recording)
 * March 8 - [Agenda & Minutes](https://docs.google.com/document/d/1lcbDKdrfOfb09x9gtNX54RdP3286Z25mcK65QjweJLg/edit?usp=sharing) | [Call Recording](https://vitalwave.box.com/v/20180308-dsme-call-recording)
