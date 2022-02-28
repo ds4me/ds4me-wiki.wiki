@@ -1,6 +1,6 @@
 This page contains software requirements documentation created through the DSME grant. 
 
-**Status**: Current version v1.1 published May 7, 2018
+**Published:** May 7, 2018
 
 ***
 
