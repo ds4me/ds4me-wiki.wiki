@@ -1,4 +1,4 @@
-This page contains a list of organizations who have committed as participating members of the community of practice. If you are interested in participating, please reach out to [derek.treatman@vitalwave.com](mailto:derek.treatman@vitalwave.com).
+This page contains a historical list of organizations who participated as members of the DSME Community under the DSME grant (2017-2021). 
 
 ### Members
 1. 2Paths
