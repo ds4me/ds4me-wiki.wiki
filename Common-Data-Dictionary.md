@@ -1,6 +1,6 @@
 This page contains requirements documentation and links to relevant workspaces for collaboration on the Common Data Dictionary (CDD) common good.
 
-**Status:** First version of the CDD released (September 2019): [here](https://app.openconceptlab.org/#/orgs/DSME/sources/CDD)
+**Published:** September 2019 - [https://app.openconceptlab.org/#/orgs/DSME/sources/CDD](https://app.openconceptlab.org/#/orgs/DSME/sources/CDD)
 
 ***
 
