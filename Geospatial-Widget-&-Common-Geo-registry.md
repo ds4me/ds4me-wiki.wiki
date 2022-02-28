@@ -13,25 +13,12 @@ This page contains requirements documentation and links to relevant workspaces f
 * [Common Geo-Registry REST API Specification](https://terraframe.github.io/common-geo-registry-specification-rest-api-docs/)
 
 ***
-### Call-in Details
-* Bi-weekly on Mondays at 9:00 PDT / 12:00 EDT / **16:00 UTC** / 17:00 WAT / 18:00 CEST/SAST/CAT / 19:00 EAT
-* Link: [https://vitalwave.zoom.us/j/570977626](https://vitalwave.zoom.us/j/570977626) 
 
-### 2020 Call Schedule
+### 2020 Calls
 
 * February 10 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.eeqb6hwmve6u)
-* March 9
-* April 13
-* May 11
-* June 7
-* July 13
-* August 10
-* September 14
-* October 12
-* November 9
-* December 14
 
-### 2019 Call Schedule
+### 2019 Calls
 
 * January 14 - [Agenda & Minutes](https://docs.google.com/document/d/1ZcUbnKNJa6Qo-Czd68cGCjA_c-wt93418WZ3UIJDvAM/edit?usp=sharing) 
 * January 28 - [Agenda & Minutes](https://docs.google.com/document/d/1a0w98DsW6VMqMoeSrogQSZiBn2V6wxVGm1Ihk0UP2dM/edit?usp=sharing)
@@ -52,7 +39,7 @@ This page contains requirements documentation and links to relevant workspaces f
 * November 11 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.cm8a0lnzqeb0)
 * December 9 - [Agenda & Minutes](https://docs.google.com/document/d/1OSfJqC356fsf5jz11tz41e3qXM2u8qDOFErBoVQOD9U/edit#heading=h.qo310ax5dp7a)
 
-### 2018 Call Schedule
+### 2018 Calls
 
 * February 16 - [Agenda & Minutes](https://docs.google.com/document/d/1dRnTyUAsnev1bj6ckjCvjx3ukbNnx0hkLfP5cOwTyuU/edit?usp=sharing)
 * March 2 - [Agenda & Minutes](https://docs.google.com/document/d/1REufVjHqKnFCo7ne-7NJF7Gbmdh0TLFpsKQxqUXYMjE/edit?usp=sharing)
