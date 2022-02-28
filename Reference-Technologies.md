@@ -1,7 +1,5 @@
 This page contains a list of links to relevant documentation for community members software platforms that support use cases defined in the [[Requirements Documentation]].
 
-**Status:** Updated with DHIS2 and Reveal documentation on December 6, 2019
-
 ***
 
 ### Reference Technologies
