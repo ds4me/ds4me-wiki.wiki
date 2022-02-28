@@ -24,15 +24,6 @@ This RFP is focused only on the technical enhancement of mobile platforms and it
  
 The envisioned solution is comprised of multiple, interoperable digital tools that are also linked to DHIS2 as described in the separate scopes of work below. Bidding organizations are encouraged to form consortia and submit joint proposals if appropriate.
 
-The attached RFP details key dates, evaluation criteria, and the process for bidders to submit clarifying questions. Proposals must be emailed to Vital Wave on or before May 29, no later than midnight Pacific Daylight Time to:
-
-Derek Treatman, Director, Technology Solutions, Vital Wave
-derek.treatman@vitalwave.com 
-
-With a copy to:
-Brendan Smith, VP, Professional Services, Vital Wave 
-brendan.smith@vitalwave.com 
-
 
 Eligibility Criteria
 Applying organizations or consortia must have had experience
